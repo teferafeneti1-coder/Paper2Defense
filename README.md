@@ -78,3 +78,33 @@ All ScholarXIV and LLM traffic is mocked; tests never hit live APIs or keys.
 ```bash
 .venv/bin/python -m pytest backend/tests -q
 ```
+
+
+## Deployment
+
+One service deploys the whole app: the FastAPI process serves both the API and
+`frontend/index.html` at `/`, so there is no separate frontend host and no CORS
+setup. Demo mode works with zero secrets because the demo caches are committed
+under `data/demo_cache/`.
+
+Docker (any container host):
+
+```bash
+docker build -t paper2defense .
+docker run -p 8000:8000 \
+  -e SCHOLARXIV_API_KEY=... \
+  -e P2D_LLM_BASE_URL=https://api.groq.com/openai/v1 \
+  -e P2D_LLM_API_KEY=... \
+  -e P2D_LLM_MODEL=openai/gpt-oss-120b \
+  paper2defense
+```
+
+PaaS (Render/Railway/Fly-style), repo root as the service directory:
+
+- Build: `pip install -r backend/requirements.txt`
+- Start: `bash -c "cd backend && python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT"`
+- Environment: set `SCHOLARXIV_BASE_URL`, `SCHOLARXIV_API_KEY`, and the
+  optional `P2D_LLM_*` variables in the dashboard — never commit real keys.
+
+The container image deliberately excludes `backend/.env`; secrets belong in the
+hosting platform's environment configuration only.
