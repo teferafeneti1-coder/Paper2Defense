@@ -1,0 +1,6 @@
+# Root-level requirements for Vercel's Python runtime (@vercel/python).
+# Mirrors backend/requirements.txt minus dev-only tooling (pytest).
+fastapi>=0.110
+httpx>=0.27
+python-dotenv>=1.0
+uvicorn>=0.29
