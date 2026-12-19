@@ -1,0 +1,701 @@
+{
+  "topic_id": "supply_chain_sbom",
+  "query": "software supply chain security SBOM attestation",
+  "fetched_at": "2026-12-18T16:45:58Z",
+  "source": "scholarxiv-live",
+  "data": [
+    {
+      "_id": "6a06a9ed23e6a6fcc35f7820",
+      "id": "https://arxiv.org/abs/2511.12274v1",
+      "extractedID": "2511.12274v1",
+      "updated": "2025-11-15T16:02:14Z",
+      "published": "2025-11-15T16:02:14Z",
+      "title": "Software Supply Chain Security of Web3",
+      "summary": "Web3 applications, built on blockchain technology, manage billions of dollars in digital assets through decentralized applications (dApps) and smart contracts. These systems rely on complex, software supply chains that introduce significant security vulnerabilities. This paper examines the software supply chain security challenges unique to the Web3 ecosystem, where traditional Web2 software supply chain problems intersect with the immutable and high-stakes nature of blockchain technology. We analyze the threat landscape and propose mitigation strategies to strengthen the security posture of Web3 systems.",
+      "authors": [
+        "Martin Monperrus"
+      ],
+      "doi": "10.1109/APSEC66846.2025.00012",
+      "journalRef": "Proceedings of 32nd Asia-Pacific Software Engineering Conference (APSEC), 2025",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2511.12274v1",
+      "absLink": "https://arxiv.org/abs/2511.12274v1",
+      "baseArxivID": "2511.12274",
+      "latestVersion": "v1",
+      "submitter": "Martin Monperrus",
+      "authorsRaw": "Martin Monperrus",
+      "authorsParsed": [
+        [
+          "Monperrus",
+          "Martin",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-11-15T16:02:14Z"
+        }
+      ],
+      "updateDate": "2026-03-19T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2511.12274v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2511.12274v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a090e93b938eb18257933a8",
+      "id": "https://arxiv.org/abs/2209.04006v1",
+      "extractedID": "2209.04006v1",
+      "updated": "2022-09-08T19:13:53Z",
+      "published": "2022-09-08T19:13:53Z",
+      "title": "What is Software Supply Chain Security?",
+      "summary": "The software supply chain involves a multitude of tools and processes that enable software developers to write, build, and ship applications. Recently, security compromises of tools or processes has led to a surge in proposals to address these issues. However, these proposals commonly overemphasize specific solutions or conflate goals, resulting in unexpected consequences, or unclear positioning and usage. In this paper, we make the case that developing practical solutions is not possible until the community has a holistic view of the security problem; this view must include both the technical and procedural aspects. To this end, we examine three use cases to identify common security goals, and present a goal-oriented taxonomy of existing solutions demonstrating a holistic overview of software supply chain security.",
+      "authors": [
+        "Marcela S. Melara",
+        "Mic Bowman"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2209.04006v1",
+      "absLink": "https://arxiv.org/abs/2209.04006v1",
+      "baseArxivID": "2209.04006",
+      "latestVersion": "v1",
+      "submitter": "Marcela Melara",
+      "authorsRaw": "Marcela S. Melara and Mic Bowman",
+      "authorsParsed": [
+        [
+          "Melara",
+          "Marcela S.",
+          ""
+        ],
+        [
+          "Bowman",
+          "Mic",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2022-09-08T19:13:53Z"
+        }
+      ],
+      "updateDate": "2022-09-12T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2209.04006v1",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2209.04006v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a078e9f6a7ae101b80b2793",
+      "id": "https://arxiv.org/abs/2508.03856v1",
+      "extractedID": "2508.03856v1",
+      "updated": "2025-08-05T19:14:37Z",
+      "published": "2025-08-05T19:14:37Z",
+      "title": "Evaluating Software Supply Chain Security in Research Software",
+      "summary": "The security of research software is essential for ensuring the integrity and reproducibility of scientific results. However, research software security is still largely unexplored. Due to its dependence on open source components and distributed development practices, research software is particularly vulnerable to supply chain attacks. This study analyses 3,248 high-quality, largely peer-reviewed research software repositories using the OpenSSF Scorecard. We find a generally weak security posture with an average score of 3.5/10. Important practices, such as signed releases and branch protection, are rarely implemented. Finally, we present actionable, low-effort recommendations that can help research teams improve software security and mitigate potential threats to scientific integrity.",
+      "authors": [
+        "Richard Hegewald",
+        "Rebecca Beyer"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.SE",
+      "category": [
+        "cs.SE",
+        "cs.CR"
+      ],
+      "comment": "Accepted at conference GI SKILL 2025",
+      "pdfLink": "https://arxiv.org/pdf/2508.03856v1",
+      "absLink": "https://arxiv.org/abs/2508.03856v1",
+      "baseArxivID": "2508.03856",
+      "latestVersion": "v1",
+      "submitter": "Richard Hegewald",
+      "authorsRaw": "Richard Hegewald and Rebecca Beyer",
+      "authorsParsed": [
+        [
+          "Hegewald",
+          "Richard",
+          ""
+        ],
+        [
+          "Beyer",
+          "Rebecca",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-08-05T19:14:37Z"
+        }
+      ],
+      "updateDate": "2025-08-07T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2508.03856v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2508.03856v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a06e8c123e6a6fcc36290d2",
+      "id": "https://arxiv.org/abs/2509.16899v1",
+      "extractedID": "2509.16899v1",
+      "updated": "2025-09-21T03:22:05Z",
+      "published": "2025-09-21T03:22:05Z",
+      "title": "Security Vulnerabilities in Software Supply Chain for Autonomous Vehicles",
+      "summary": "The interest in autonomous vehicles (AVs) for critical missions, including transportation, rescue, surveillance, reconnaissance, and mapping, is growing rapidly due to their significant safety and mobility benefits. AVs consist of complex software systems that leverage artificial intelligence (AI), sensor fusion algorithms, and real-time data processing. Additionally, AVs are becoming increasingly reliant on open-source software supply chains, such as open-source packages, third-party software components, AI models, and third-party datasets. Software security best practices in the automotive sector are often an afterthought for developers. Thus, significant cybersecurity risks exist in the software supply chain of AVs, particularly when secure software development practices are not rigorously implemented. For example, Upstream's 2024 Automotive Cybersecurity Report states that 49.5% of cyberattacks in the automotive sector are related to exploiting security vulnerabilities in software systems. In this chapter, we analyze security vulnerabilities in open-source software components in AVs. We utilize static analyzers on popular open-source AV software, such as Autoware, Apollo, and openpilot. Specifically, this chapter covers: (1) prevalent software security vulnerabilities of AVs; and (2) a comparison of static analyzer outputs for different open-source AV repositories. The goal is to inform researchers, practitioners, and policymakers about the existing security flaws in the commonplace open-source software ecosystem in the AV domain. The findings would emphasize the necessity of security best practices earlier in the software development lifecycle to reduce cybersecurity risks, thereby ensuring system reliability, safeguarding user data, and maintaining public trust in an increasingly automated world.",
+      "authors": [
+        "Md Wasiul Haque",
+        "Md Erfan",
+        "Sagar Dasgupta",
+        "Md Rayhanur Rahman",
+        "Mizanur Rahman"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR"
+      ],
+      "comment": "16 pages, 9 figures, 10 tables",
+      "pdfLink": "https://arxiv.org/pdf/2509.16899v1",
+      "absLink": "https://arxiv.org/abs/2509.16899v1",
+      "baseArxivID": "2509.16899",
+      "latestVersion": "v1",
+      "submitter": "Md. Wasiul Haque",
+      "authorsRaw": "Md Wasiul Haque, Md Erfan, Sagar Dasgupta, Md Rayhanur Rahman, Mizanur Rahman",
+      "authorsParsed": [
+        [
+          "Haque",
+          "Md Wasiul",
+          ""
+        ],
+        [
+          "Erfan",
+          "Md",
+          ""
+        ],
+        [
+          "Dasgupta",
+          "Sagar",
+          ""
+        ],
+        [
+          "Rahman",
+          "Md Rayhanur",
+          ""
+        ],
+        [
+          "Rahman",
+          "Mizanur",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-09-21T03:22:05Z"
+        }
+      ],
+      "updateDate": "2025-09-23T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2509.16899v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2509.16899v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a0792046a7ae101b80bf871",
+      "id": "https://arxiv.org/abs/2506.03507v2",
+      "extractedID": "2506.03507v2",
+      "updated": "2025-06-05T16:49:12Z",
+      "published": "2025-06-04T02:49:04Z",
+      "title": "Software Bill of Materials in Software Supply Chain Security A Systematic Literature Review",
+      "summary": "Software Bill of Materials (SBOMs) are increasingly regarded as essential tools for securing software supply chains (SSCs), yet their real-world use and adoption barriers remain poorly understood. This systematic literature review synthesizes evidence from 40 peer-reviewed studies to evaluate how SBOMs are currently used to bolster SSC security. We identify five primary application areas: vulnerability management, transparency, component assessment, risk assessment, and SSC integrity. Despite clear promise, adoption is hindered by significant barriers: generation tooling, data privacy, format/standardization, sharing/distribution, cost/overhead, vulnerability exploitability, maintenance, analysis tooling, false positives, hidden packages, and tampering. To structure our analysis, we map these barriers to the ISO/IEC 25019:2023 Quality-in-Use model, revealing critical deficiencies in SBOM trustworthiness, usability, and suitability for security tasks. We also highlight key gaps in the literature. These include the absence of applying machine learning techniques to assess SBOMs and limited evaluation of SBOMs and SSCs using software quality assurance techniques. Our findings provide actionable insights for researchers, tool developers, and practitioners seeking to advance SBOM-driven SSC security and lay a foundation for future work at the intersection of SSC assurance, automation, and empirical software engineering.",
+      "authors": [
+        "Eric O'Donoghue",
+        "Yvette Hastings",
+        "Ernesto Ortiz",
+        "A. Redempta Manzi Muneza"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.SE",
+      "category": [
+        "cs.SE",
+        "cs.CR"
+      ],
+      "comment": "Needed further author approval",
+      "pdfLink": "https://arxiv.org/pdf/2506.03507v2",
+      "absLink": "https://arxiv.org/abs/2506.03507v2",
+      "baseArxivID": "2506.03507",
+      "latestVersion": "v2",
+      "submitter": "Eric O'Donoghue",
+      "authorsRaw": "Eric O'Donoghue, Yvette Hastings, Ernesto Ortiz, A. Redempta Manzi Muneza",
+      "authorsParsed": [
+        [
+          "O'Donoghue",
+          "Eric",
+          ""
+        ],
+        [
+          "Hastings",
+          "Yvette",
+          ""
+        ],
+        [
+          "Ortiz",
+          "Ernesto",
+          ""
+        ],
+        [
+          "Muneza",
+          "A. Redempta Manzi",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-06-04T02:49:04Z"
+        },
+        {
+          "version": "v2",
+          "created": "2025-06-05T16:49:12Z"
+        }
+      ],
+      "updateDate": "2025-06-06T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2506.03507v2",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2506.03507v2",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a07954f6a7ae101b80e0212",
+      "id": "https://arxiv.org/abs/2412.13988v1",
+      "extractedID": "2412.13988v1",
+      "updated": "2024-12-18T16:07:32Z",
+      "published": "2024-12-18T16:07:32Z",
+      "title": "RAG for Effective Supply Chain Security Questionnaire Automation",
+      "summary": "In an era where digital security is crucial, efficient processing of security-related inquiries through supply chain security questionnaires is imperative. This paper introduces a novel approach using Natural Language Processing (NLP) and Retrieval-Augmented Generation (RAG) to automate these responses. We developed QuestSecure, a system that interprets diverse document formats and generates precise responses by integrating large language models (LLMs) with an advanced retrieval system. Our experiments show that QuestSecure significantly improves response accuracy and operational efficiency. By employing advanced NLP techniques and tailored retrieval mechanisms, the system consistently produces contextually relevant and semantically rich responses, reducing cognitive load on security teams and minimizing potential errors. This research offers promising avenues for automating complex security management tasks, enhancing organizational security processes.",
+      "authors": [
+        "Zaynab Batool Reza",
+        "Abdul Rafay Syed",
+        "Omer Iqbal",
+        "Ethel Mensah",
+        "Qian Liu",
+        "Maxx Richard Rahman",
+        "Wolfgang Maass"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.LG",
+      "category": [
+        "cs.LG"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2412.13988v1",
+      "absLink": "https://arxiv.org/abs/2412.13988v1",
+      "baseArxivID": "2412.13988",
+      "latestVersion": "v1",
+      "submitter": "Zaynab Batool Reza",
+      "authorsRaw": "Zaynab Batool Reza, Abdul Rafay Syed, Omer Iqbal, Ethel Mensah, Qian Liu, Maxx Richard Rahman, Wolfgang Maass",
+      "authorsParsed": [
+        [
+          "Reza",
+          "Zaynab Batool",
+          ""
+        ],
+        [
+          "Syed",
+          "Abdul Rafay",
+          ""
+        ],
+        [
+          "Iqbal",
+          "Omer",
+          ""
+        ],
+        [
+          "Mensah",
+          "Ethel",
+          ""
+        ],
+        [
+          "Liu",
+          "Qian",
+          ""
+        ],
+        [
+          "Rahman",
+          "Maxx Richard",
+          ""
+        ],
+        [
+          "Maass",
+          "Wolfgang",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2024-12-18T16:07:32Z"
+        }
+      ],
+      "updateDate": "2024-12-19T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2412.13988v1",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2412.13988v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a090e72b938eb18257931a8",
+      "id": "https://arxiv.org/abs/2209.04917v1",
+      "extractedID": "2209.04917v1",
+      "updated": "2022-09-11T18:52:11Z",
+      "published": "2022-09-11T18:52:11Z",
+      "title": "Towards Security Enhancement of Blockchain-based Supply Chain Management",
+      "summary": "The cybersecurity of modern systems has dramatically increased attention from both industrial and academia perspectives. In the recent era, the popularity of the blockchain-based system has traditionally been emergent among various industrials sectors especially in supply chain management due to its streamlined nature. This reveals the importance of the quality aspects from a supply chain management perspective. Many industries realized the importance of having quality systems for supply chain management and logistics. The emergence of blockchain technology has created several potential innovations in handling and tracking business activities over the supply chain processes as specific. This paper shed the light on the blockchain and specifically on a smart contract technology which been used to handle the process of creation, verification and checking data over the supply chain management process. Then, touch upon the area of blockchain cybersecurity in the supply chain context. More and more, since the smart contract handles the transfer of data over different locations, then the security protection should be strong enough to secure the data and the assets from any attacks. Finally, the paper examines the main security attacks that affect the data on the blockchain and propose a solution",
+      "authors": [
+        "Abdul Khalique Shaikh A. K. Al-Alawi",
+        "L. R.",
+        "Al-Busaidi",
+        "R.",
+        "Shaikh"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.CY"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2209.04917v1",
+      "absLink": "https://arxiv.org/abs/2209.04917v1",
+      "baseArxivID": "2209.04917",
+      "latestVersion": "v1",
+      "submitter": "Abdul Khalique Shaikh Dr",
+      "authorsRaw": "Abdul Khalique Shaikh A.K. Al-Alawi, L. R., Al-Busaidi, R., Shaikh",
+      "authorsParsed": [
+        [
+          "Al-Alawi",
+          "Abdul Khalique Shaikh A. K.",
+          ""
+        ],
+        [
+          "R.",
+          "L.",
+          ""
+        ],
+        [
+          "Al-Busaidi",
+          "",
+          ""
+        ],
+        [
+          "R.",
+          "",
+          ""
+        ],
+        [
+          "Shaikh",
+          "",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2022-09-11T18:52:11Z"
+        }
+      ],
+      "updateDate": "2022-09-13T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2209.04917v1",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2209.04917v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a06ac8123e6a6fcc35fd90e",
+      "id": "https://arxiv.org/abs/2603.00195v1",
+      "extractedID": "2603.00195v1",
+      "updated": "2026-02-27T06:21:53Z",
+      "published": "2026-02-27T06:21:53Z",
+      "title": "Formal Analysis and Supply Chain Security for Agentic AI Skills",
+      "summary": "The rapid proliferation of agentic AI skill ecosystems -- exemplified by OpenClaw (228,000 GitHub stars) and Anthropic Agent Skills (75,600 stars) -- has introduced a critical supply chain attack surface. The ClawHavoc campaign (January-February 2026) infiltrated over 1,200 malicious skills into the OpenClaw marketplace, while MalTool catalogued 6,487 malicious tools that evade conventional detection. In response, twelve reactive security tools emerged, yet all rely on heuristic methods that provide no formal guarantees. We present SkillFortify, the first formal analysis framework for agent skill supply chains, with six contributions: (1) the DY-Skill attacker model, a Dolev-Yao adaptation to the five-phase skill lifecycle with a maximality proof; (2) a sound static analysis framework grounded in abstract interpretation; (3) capability-based sandboxing with a confinement proof; (4) an Agent Dependency Graph with SAT-based resolution and lockfile semantics; (5) a trust score algebra with formal monotonicity; and (6) SkillFortifyBench, a 540-skill benchmark. SkillFortify achieves 96.95% F1 (95% CI: [95.1%, 98.4%]) with 100% precision and 0% false positive rate on 540 skills, while SAT-based resolution handles 1,000-node graphs in under 100 ms.",
+      "authors": [
+        "Varun Pratap Bhardwaj"
+      ],
+      "doi": "10.5281/zenodo.18787663",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "comment": "31 pages, 5 theorems with full proofs, 70 references, open-source tool: https://github.com/varun369/skillfortify",
+      "pdfLink": "https://arxiv.org/pdf/2603.00195v1",
+      "absLink": "https://arxiv.org/abs/2603.00195v1",
+      "baseArxivID": "2603.00195",
+      "latestVersion": "v1",
+      "submitter": "Varun Pratap Bhardwaj",
+      "authorsRaw": "Varun Pratap Bhardwaj",
+      "authorsParsed": [
+        [
+          "Bhardwaj",
+          "Varun Pratap",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2026-02-27T06:21:53Z"
+        }
+      ],
+      "updateDate": "2026-03-03T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2603.00195v1",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.00195v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a0792286a7ae101b80c1a21",
+      "id": "https://arxiv.org/abs/2505.22023v1",
+      "extractedID": "2505.22023v1",
+      "updated": "2025-05-28T06:42:37Z",
+      "published": "2025-05-28T06:42:37Z",
+      "title": "Securing the Software Package Supply Chain for Critical Systems",
+      "summary": "Software systems have grown as an indispensable commodity used across various industries, and almost all essential services depend on them for effective operation. The software is no longer an independent or stand-alone piece of code written by a developer but rather a collection of packages designed by multiple developers across the globe. Ensuring the reliability and resilience of these systems is crucial since emerging threats target software supply chains, as demonstrated by the widespread SolarWinds hack in late 2020. These supply chains extend beyond patches and updates, involving distribution networks throughout the software lifecycle. Industries like smart grids, manufacturing, healthcare, and finance rely on interconnected software systems and their dependencies for effective functioning. To secure software modules and add-ons, robust distribution architectures are essential. The proposed chapter enhances the existing delivery frameworks by including a permissioned ledger with Proof of Authority consensus and multi-party signatures. The proposed system aims to prevent attacks while permitting every stakeholder to verify the same. Critical systems can interface with the secure pipeline without disrupting existing functionalities, thus preventing the cascading effect of an attack at any point in the supply chain.",
+      "authors": [
+        "Ritwik Murali",
+        "Akash Ravi"
+      ],
+      "doi": "10.1201/9781032711300-25",
+      "journalRef": "Cybersecurity and Data Science Innovations for Sustainable Development of HEICC. CRC Press 361-374.2025",
+      "primaryCategory": "cs.SE",
+      "category": [
+        "cs.SE",
+        "cs.CR"
+      ],
+      "comment": "14 Pages,3 Figures. Published as a chapter in the book, \"Cybersecurity and Data Science Innovations for Sustainable Development of HEICC\". CRC Press, eBook ISBN: 9781032711300",
+      "pdfLink": "https://arxiv.org/pdf/2505.22023v1",
+      "absLink": "https://arxiv.org/abs/2505.22023v1",
+      "baseArxivID": "2505.22023",
+      "latestVersion": "v1",
+      "submitter": "Ritwik Murali",
+      "authorsRaw": "Ritwik Murali and Akash Ravi",
+      "authorsParsed": [
+        [
+          "Murali",
+          "Ritwik",
+          ""
+        ],
+        [
+          "Ravi",
+          "Akash",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-05-28T06:42:37Z"
+        }
+      ],
+      "updateDate": "2025-05-29T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2505.22023v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2505.22023v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a07bc0c6a7ae101b8141966",
+      "id": "https://arxiv.org/abs/2304.05200v1",
+      "extractedID": "2304.05200v1",
+      "updated": "2023-04-11T13:10:48Z",
+      "published": "2023-04-11T13:10:48Z",
+      "title": "Journey to the Center of Software Supply Chain Attacks",
+      "summary": "This work discusses open-source software supply chain attacks and proposes a general taxonomy describing how attackers conduct them. We then provide a list of safeguards to mitigate such attacks. We present our tool \"Risk Explorer for Software Supply Chains\" to explore such information and we discuss its industrial use-cases.",
+      "authors": [
+        "Piergiorgio Ladisa",
+        "Serena Elisa Ponta",
+        "Antonino Sabetta",
+        "Matias Martinez",
+        "Olivier Barais"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "comment": "arXiv admin note: substantial text overlap with arXiv:2204.04008",
+      "pdfLink": "https://arxiv.org/pdf/2304.05200v1",
+      "absLink": "https://arxiv.org/abs/2304.05200v1",
+      "baseArxivID": "2304.05200",
+      "latestVersion": "v1",
+      "submitter": "Piergiorgio Ladisa",
+      "authorsRaw": "Piergiorgio Ladisa, Serena Elisa Ponta, Antonino Sabetta, Matias Martinez, Olivier Barais",
+      "authorsParsed": [
+        [
+          "Ladisa",
+          "Piergiorgio",
+          ""
+        ],
+        [
+          "Ponta",
+          "Serena Elisa",
+          ""
+        ],
+        [
+          "Sabetta",
+          "Antonino",
+          ""
+        ],
+        [
+          "Martinez",
+          "Matias",
+          ""
+        ],
+        [
+          "Barais",
+          "Olivier",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2023-04-11T13:10:48Z"
+        }
+      ],
+      "updateDate": "2023-04-12T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2304.05200v1",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2304.05200v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 10,
+    "hasMore": false,
+    "nextPage": null
+  }
+}

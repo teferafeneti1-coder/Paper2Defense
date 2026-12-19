@@ -1,0 +1,606 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paper2Defense — Literature-Grounded Cybersecurity Defense</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F3D8',
+        'on-success-container': '#0B461C',
+        'warning': '#8A5300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C7',
+        'on-warning-container': '#5C3600',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#565F70',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E0F5',
+        'light-on-secondary-container': '#131C2B',
+        'light-tertiary': '#321C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#4F2F00',
+        'light-on-tertiary-container': '#FFDDB9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1B1E',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1E',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#AEC7F7',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Hubot Sans"', 'sans-serif'],
+        'headline': ['"Hubot Sans"', 'sans-serif'],
+        'title': ['"Hubot Sans"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '15px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Hubot+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top App Bar -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+    <div class="flex items-center gap-gutter-md">
+      <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">shield_lock</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Paper2Defense</span>
+          <span class="px-gutter-sm py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">ScholarXIV</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Literature-grounded cybersecurity defense &amp; citation synthesis</p>
+      </div>
+    </div>
+
+    <!-- Mode Toggle & Data Source Indicator -->
+    <div class="flex flex-wrap items-center gap-gutter-md">
+      <div class="flex items-center gap-gutter-xs bg-light-surface-container p-gutter-xs rounded border border-light-outline-variant" role="group" aria-label="Data source mode">
+        <button id="btn-mode-live" type="button" onclick="setDataMode(false)" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change text-light-on-surface-variant hover:text-light-on-surface">
+          <span data-design-text-token="label-sm">Live Mode</span>
+        </button>
+        <button id="btn-mode-demo" type="button" onclick="setDataMode(true)" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change bg-light-primary text-light-on-primary">
+          <span data-design-text-token="label-sm">Cached Demo Mode</span>
+        </button>
+      </div>
+
+      <!-- Active Data Source Badge -->
+      <span id="data-source-badge" data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">offline_pin</span>
+        <span id="data-source-label" data-design-text-token="label-sm">Cached Demo Mode (Offline)</span>
+      </span>
+
+      <button id="btn-toggle-logs" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="toggleTransparencyPanel()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">fact_check</span>
+        <span data-design-text-token="label-lg">Transparency Log</span>
+        <span id="log-count-badge" class="px-gutter-xs py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">3</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main 3-Column Workspace -->
+  <div class="flex-1 grid grid-cols-1 lg:grid-cols-12">
+
+    <!-- Left Rail: Offline Threat Topics, Collections & MCP Tools -->
+    <aside class="lg:col-span-3 bg-light-surface-container-low border-r border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Pre-loaded Offline Threat Topics -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Showcase Threat Topics</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3 cached</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- Topic 1 -->
+          <div role="button" tabindex="0" onclick="loadThreatTopic(&#39;prompt_injection_llm&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface-container-lowest border border-light-primary p-gutter-md flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-lowest">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Prompt Injection &amp; LLM Agents</span>
+              <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">arrow_forward</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">MITRE ATLAS • Tool-use sandboxing</p>
+          </div>
+
+          <!-- Topic 2 -->
+          <div role="button" tabindex="0" onclick="loadThreatTopic(&#39;supply_chain_sbom&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change hover:border-light-primary">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Supply Chain &amp; SBOM Attestation</span>
+              <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">SLSA • Dependency confusion</p>
+          </div>
+
+          <!-- Topic 3 -->
+          <div role="button" tabindex="0" onclick="loadThreatTopic(&#39;ransomware_edr_evasion&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change hover:border-light-primary">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Ransomware &amp; EDR Evasion</span>
+              <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ATT&amp;CK • Telemetry hardening</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Auto-Saved ScholarXIV Collections -->
+      <section class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Saved Collections</h2>
+          <span id="collection-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">1 active</span>
+        </div>
+        <div id="collections-list" class="flex flex-col gap-gutter-xs">
+          <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">folder_special</span>
+              <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Paper2Defense — Active Briefs</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- MCP Agent & Router Controls -->
+      <section class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <h2 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">MCP &amp; Model Router</h2>
+        <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-sm">
+          <label for="router-model-select" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Synthesis Model (/api/v1/router)</label>
+          <select id="router-model-select" class="w-full rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-sm py-gutter-xs px-gutter-sm">
+            <option value="scholarxiv-defense-reasoning-v1">scholarxiv-defense-reasoning-v1</option>
+            <option value="scholarxiv-fast-triage">scholarxiv-fast-triage</option>
+          </select>
+          <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+            <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">search_papers</span>
+            <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">lookup_paper</span>
+            <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">export_citation</span>
+          </div>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Center Workspace: Search, Defense Synthesis & Literature Cards -->
+    <main class="lg:col-span-6 p-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Search & Filter Bar -->
+      <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex flex-col sm:flex-row gap-gutter-sm">
+          <div class="flex-1 relative">
+            <input id="search-input" type="text" value="prompt injection LLM agent defense" placeholder="Search arXiv &amp; external indexes (e.g. CVE, SBOM, prompt injection)..." class="w-full rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+          </div>
+          <button id="btn-search" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="runSearch()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">search</span>
+            <span data-design-text-token="label-lg">Search Literature</span>
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md text-body-sm text-light-on-surface-variant">
+          <label class="flex items-center gap-gutter-xs">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Sort:</span>
+            <select id="sort-by" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-sm py-1 px-gutter-sm">
+              <option value="relevance">Relevance</option>
+              <option value="publishedDate">Published Date</option>
+              <option value="citations">Citations</option>
+            </select>
+          </label>
+          <label class="flex items-center gap-gutter-xs">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Order:</span>
+            <select id="sort-order" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-sm py-1 px-gutter-sm">
+              <option value="desc">Descending</option>
+              <option value="asc">Ascending</option>
+            </select>
+          </label>
+          <label class="flex items-center gap-gutter-xs">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Max:</span>
+            <select id="max-results" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-sm py-1 px-gutter-sm">
+              <option value="5">5 papers</option>
+              <option value="10">10 papers</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <!-- Defense Brief Synthesis Card -->
+      <section id="defense-brief-card" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div>
+            <h1 id="brief-title" class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md">
+              Defense Brief: Indirect Prompt Injection in LLM Tool-Use Agents
+            </h1>
+            <p id="brief-subtitle" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Grounded in 3 peer-reviewed papers • Auto-saved to ScholarXIV Collection
+            </p>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-error-container text-light-on-error-container font-label text-label-sm" data-design-text-token="label-sm">
+            High Severity • ATLAS AML.T0051
+          </span>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="rounded bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Recommended Mitigations</h3>
+            <ul id="brief-mitigations" class="list-disc pl-gutter-md font-body text-body-md text-light-on-surface-variant flex flex-col gap-gutter-xs">
+              <li>Enforce privilege separation between untrusted RAG retrieval and privileged tool execution [arXiv:2402.11892].</li>
+              <li>Apply structured spot-lighting &amp; taint tracking on external tool outputs [arXiv:2403.09120].</li>
+            </ul>
+          </div>
+          <div class="rounded bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Detection &amp; Telemetry</h3>
+            <ul id="brief-telemetry" class="list-disc pl-gutter-md font-body text-body-md text-light-on-surface-variant flex flex-col gap-gutter-xs">
+              <li>Monitor anomalous tool-call parameter drift against user intent embeddings.</li>
+              <li>Log all MCP tool invocations with immutable request parameters and paper provenance.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Retrieved Papers List -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Grounded Literature</h2>
+          <span id="results-meta" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3 papers • Cached Demo</span>
+        </div>
+
+        <div id="papers-list" class="flex flex-col gap-gutter-md">
+          <!-- Paper 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div class="flex-1">
+                <h3 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">
+                  Defending Tool-Augmented LLMs via Capability Sandboxing and Taint Tracking
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  E. Bagdasarian, V. Shmatikov • arXiv:2402.11892 • 2024
+                </p>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-sm bg-success-container text-on-success-container font-mono text-mono-sm" data-design-text-token="mono-sm">
+                Full Text
+              </span>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Demonstrates that dual-LLM isolation combined with explicit capability tokens prevents indirect prompt injection from exfiltrating sensitive workspace context across 14 agent benchmarks.
+            </p>
+            <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Citations: 84 • Saved to Collection</span>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" onclick="exportPaperCitation(&#39;2402.11892&#39;, &#39;bibtex&#39;)" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-sm">BibTeX</span>
+                </button>
+                <button type="button" onclick="exportPaperCitation(&#39;2402.11892&#39;, &#39;apa&#39;)" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-sm">APA</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Paper 2 (403 Fallback Example) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div class="flex-1">
+                <h3 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">
+                  Spotlighting: Defending Against Indirect Prompt Injection with Delimiting
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  K. Hines, G. Lopez, M. Hall • arXiv:2403.09120 • 2024
+                </p>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-sm bg-warning-container text-on-warning-container font-mono text-mono-sm" data-design-text-token="mono-sm">
+                Abstract Fallback (403)
+              </span>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Introduces datamarking and encoding transformations on untrusted external documents, reducing attack success rates from 52% to under 2% without degrading downstream task accuracy.
+            </p>
+            <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Citations: 112 • Saved to Collection</span>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" onclick="exportPaperCitation(&#39;2403.09120&#39;, &#39;bibtex&#39;)" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-sm">BibTeX</span>
+                </button>
+                <button type="button" onclick="exportPaperCitation(&#39;2403.09120&#39;, &#39;apa&#39;)" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-sm">APA</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Right Inspector: Citation Export & Transparency Log -->
+    <aside id="transparency-panel" class="lg:col-span-3 bg-light-surface-container-low border-l border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Citation Preview -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Citation Export</h2>
+          <span id="citation-format-label" class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">BibTeX</span>
+        </div>
+        <pre id="citation-output" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm font-mono text-mono-sm text-light-on-surface overflow-x-auto whitespace-pre-wrap">@article{bagdasarian2024defending,
+  title={Defending Tool-Augmented LLMs via Capability Sandboxing},
+  author={Bagdasarian, Eugene and Shmatikov, Vitaly},
+  journal={arXiv preprint arXiv:2402.11892},
+  year={2024}
+}</pre>
+      </section>
+
+      <!-- Structured Transparency Log -->
+      <section class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Transparency Log</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Per-request audit</span>
+        </div>
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface-variant">
+                  <span data-design-text-token="label-sm">Endpoint / Tool</span>
+                </th>
+                <th scope="col" class="px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface-variant">
+                  <span data-design-text-token="label-sm">Paper IDs</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="transparency-log-body" class="divide-y divide-light-outline-variant">
+              <tr>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface">
+                  <span data-design-text-token="mono-sm">POST /api/v1/papers/search</span>
+                </td>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                  <span data-design-text-token="mono-sm">2402.11892, 2403.09120</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface">
+                  <span data-design-text-token="mono-sm">GET /api/v1/papers/2403.09120</span>
+                </td>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                  <span data-design-text-token="mono-sm">403 fallback</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface">
+                  <span data-design-text-token="mono-sm">POST /api/v1/collections</span>
+                </td>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                  <span data-design-text-token="mono-sm">col_p2d_01</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <script>
+    let isDemoMode = true;
+
+    function setDataMode(demo) {
+      isDemoMode = demo;
+      const btnLive = document.getElementById('btn-mode-live');
+      const btnDemo = document.getElementById('btn-mode-demo');
+      const badge = document.getElementById('data-source-badge');
+      const label = document.getElementById('data-source-label');
+
+      if (demo) {
+        btnDemo.className = 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change bg-light-primary text-light-on-primary';
+        btnLive.className = 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change text-light-on-surface-variant hover:text-light-on-surface';
+        badge.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm';
+        label.textContent = 'Cached Demo Mode (Offline)';
+      } else {
+        btnLive.className = 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change bg-light-primary text-light-on-primary';
+        btnDemo.className = 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change text-light-on-surface-variant hover:text-light-on-surface';
+        badge.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container font-label text-label-sm';
+        label.textContent = 'Live ScholarXIV API';
+      }
+    }
+
+    function toggleTransparencyPanel() {
+      const panel = document.getElementById('transparency-panel');
+      if (panel) panel.hidden = !panel.hidden;
+    }
+
+    async function runSearch() {
+      const query = document.getElementById('search-input').value.trim();
+      if (!query) return;
+      const sortBy = document.getElementById('sort-by').value;
+      const sortOrder = document.getElementById('sort-order').value;
+      const maxResults = parseInt(document.getElementById('max-results').value, 10);
+
+      try {
+        const res = await fetch('/api/search', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            searchFilterString: query,
+            maxResults,
+            sortBy,
+            sortOrder,
+            demoMode: isDemoMode
+          })
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        renderSearchResults(data);
+        refreshLogs();
+      } catch (_err) {
+        // Static canvas preview fallback: keep pre-rendered sample data
+      }
+    }
+
+    async function loadThreatTopic(topicId) {
+      try {
+        const res = await fetch(`/api/demo-topics/${encodeURIComponent(topicId)}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        document.getElementById('search-input').value = data.query || topicId;
+        renderSearchResults(data);
+        refreshLogs();
+      } catch (_err) {
+        // Static canvas preview fallback
+      }
+    }
+
+    async function exportPaperCitation(paperId, format) {
+      document.getElementById('citation-format-label').textContent = format.toUpperCase();
+      try {
+        const res = await fetch('/api/citations', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ paperIds: [paperId], format, demoMode: isDemoMode })
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        document.getElementById('citation-output').textContent = data.citation || '';
+        refreshLogs();
+      } catch (_err) {
+        // Static canvas preview fallback
+      }
+    }
+
+    function renderSearchResults(data) {
+      const container = document.getElementById('papers-list');
+      const meta = document.getElementById('results-meta');
+      if (data.defenseBrief) {
+        document.getElementById('brief-title').textContent = data.defenseBrief.title || 'Defense Brief';
+      }
+      const papers = data.papers || [];
+      meta.textContent = `${papers.length} papers • ${data.sourceMode === 'live' ? 'Live ScholarXIV' : 'Cached Demo'}`;
+      if (!papers.length) return;
+      container.innerHTML = papers.map((p) => `
+        <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+            <div class="flex-1">
+              <h3 class="font-headline text-title-sm text-light-on-surface">${escapeHtml(p.title)}</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml((p.authors || []).join(', '))} • ${escapeHtml(p.paperId)} • ${escapeHtml(String(p.year || ''))}</p>
+            </div>
+            <span class="px-gutter-sm py-0.5 rounded-sm ${p.fullTextFallback ? 'bg-warning-container text-on-warning-container' : 'bg-success-container text-on-success-container'} font-mono text-mono-sm">
+              ${p.fullTextFallback ? 'Abstract Fallback (403)' : 'Full Text'}
+            </span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">${escapeHtml(p.abstract || '')}</p>
+          <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Citations: ${p.citationCount ?? 0} • Saved to Collection</span>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="exportPaperCitation('${escapeHtml(p.paperId)}', 'bibtex')" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">BibTeX</button>
+              <button type="button" onclick="exportPaperCitation('${escapeHtml(p.paperId)}', 'apa')" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">APA</button>
+            </div>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    async function refreshLogs() {
+      try {
+        const res = await fetch('/api/logs');
+        if (!res.ok) return;
+        const data = await res.json();
+        const logs = data.logs || [];
+        document.getElementById('log-count-badge').textContent = String(logs.length);
+        const tbody = document.getElementById('transparency-log-body');
+        tbody.innerHTML = logs.slice(-8).reverse().map((l) => `
+          <tr>
+            <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface">${escapeHtml(l.endpoint_or_tool)}</td>
+            <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${escapeHtml((l.paper_ids_returned || []).join(', ') || l.status)}</td>
+          </tr>
+        `).join('');
+      } catch (_err) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+  </script>
+
+
+</body></html>

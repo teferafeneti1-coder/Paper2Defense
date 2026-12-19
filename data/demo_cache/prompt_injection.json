@@ -1,0 +1,653 @@
+{
+  "data": [
+    {
+      "id": "https://arxiv.org/abs/2403.04957v1",
+      "extractedID": "2403.04957v1",
+      "updated": "2024-03-07T23:46:20Z",
+      "published": "2024-03-07T23:46:20Z",
+      "title": "Automatic and Universal Prompt Injection Attacks against Large Language Models",
+      "summary": "Large Language Models (LLMs) excel in processing and generating human language, powered by their ability to interpret and follow instructions. However, their capabilities can be exploited through prompt injection attacks. These attacks manipulate LLM-integrated applications into producing responses aligned with the attacker's injected content, deviating from the user's actual requests. The substantial risks posed by these attacks underscore the need for a thorough understanding of the threats. Yet, research in this area faces challenges due to the lack of a unified goal for such attacks and their reliance on manually crafted prompts, complicating comprehensive assessments of prompt injection robustness. We introduce a unified framework for understanding the objectives of prompt injection attacks and present an automated gradient-based method for generating highly effective and universal prompt injection data, even in the face of defensive measures. With only five training samples (0.3% relative to the test data), our attack can achieve superior performance compared with baselines. Our findings emphasize the importance of gradient-based testing, which can avoid overestimation of robustness, especially for defense mechanisms.",
+      "authors": [
+        "Xiaogeng Liu",
+        "Zhiyuan Yu",
+        "Yizhe Zhang",
+        "Ning Zhang",
+        "Chaowei Xiao"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.AI",
+      "category": [
+        "cs.AI"
+      ],
+      "comment": "Pre-print, code is available at https://github.com/SheltonLiu-N/Universal-Prompt-Injection",
+      "pdfLink": "https://arxiv.org/pdf/2403.04957v1",
+      "absLink": "https://arxiv.org/abs/2403.04957v1",
+      "baseArxivID": "2403.04957",
+      "latestVersion": "v1",
+      "authorsRaw": "Xiaogeng Liu, Zhiyuan Yu, Yizhe Zhang, Ning Zhang, Chaowei Xiao",
+      "updateDate": "2024-03-07T23:46:20Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2403.04957v1",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2403.04957v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2410.05451v3",
+      "extractedID": "2410.05451v3",
+      "updated": "2025-07-03T05:45:41Z",
+      "published": "2024-10-07T19:34:35Z",
+      "title": "SecAlign: Defending Against Prompt Injection with Preference Optimization",
+      "summary": "Large language models (LLMs) are becoming increasingly prevalent in modern software systems, interfacing between the user and the Internet to assist with tasks that require advanced language understanding. To accomplish these tasks, the LLM often uses external data sources such as user documents, web retrieval, results from API calls, etc. This opens up new avenues for attackers to manipulate the LLM via prompt injection. Adversarial prompts can be injected into external data sources to override the system's intended instruction and instead execute a malicious instruction. To mitigate this vulnerability, we propose a new defense called SecAlign based on the technique of preference optimization. Our defense first constructs a preference dataset with prompt-injected inputs, secure outputs (ones that respond to the legitimate instruction), and insecure outputs (ones that respond to the injection). We then perform preference optimization on this dataset to teach the LLM to prefer the secure output over the insecure one. This provides the first known method that reduces the success rates of various prompt injections to <10%, even against attacks much more sophisticated than ones seen during training. This indicates our defense generalizes well against unknown and yet-to-come attacks. Also, SecAlign models are still practical with similar utility to the one before defensive training in our evaluations. Our code is at https://github.com/facebookresearch/SecAlign",
+      "authors": [
+        "Sizhe Chen",
+        "Arman Zharmagambetov",
+        "Saeed Mahloujifar",
+        "Kamalika Chaudhuri",
+        "David Wagner",
+        "Chuan Guo"
+      ],
+      "doi": "10.1145/3719027.3744836",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "comment": "ACM CCS 2025. Key words: prompt injection defense, LLM security, LLM-integrated applications",
+      "pdfLink": "https://arxiv.org/pdf/2410.05451v3",
+      "absLink": "https://arxiv.org/abs/2410.05451v3",
+      "baseArxivID": "2410.05451",
+      "latestVersion": "v3",
+      "authorsRaw": "Sizhe Chen, Arman Zharmagambetov, Saeed Mahloujifar, Kamalika Chaudhuri, David Wagner, Chuan Guo",
+      "updateDate": "2025-07-03T05:45:41Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2410.05451v3",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2410.05451v3",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2402.06363v2",
+      "extractedID": "2402.06363v2",
+      "updated": "2024-09-25T19:48:39Z",
+      "published": "2024-02-09T12:15:51Z",
+      "title": "StruQ: Defending Against Prompt Injection with Structured Queries",
+      "summary": "Recent advances in Large Language Models (LLMs) enable exciting LLM-integrated applications, which perform text-based tasks by utilizing their advanced language understanding capabilities. However, as LLMs have improved, so have the attacks against them. Prompt injection attacks are an important threat: they trick the model into deviating from the original application's instructions and instead follow user directives. These attacks rely on the LLM's ability to follow instructions and inability to separate prompts and user data. We introduce structured queries, a general approach to tackle this problem. Structured queries separate prompts and data into two channels. We implement a system that supports structured queries. This system is made of (1) a secure front-end that formats a prompt and user data into a special format, and (2) a specially trained LLM that can produce high-quality outputs from these inputs. The LLM is trained using a novel fine-tuning strategy: we convert a base (non-instruction-tuned) LLM to a structured instruction-tuned model that will only follow instructions in the prompt portion of a query. To do so, we augment standard instruction tuning datasets with examples that also include instructions in the data portion of the query, and fine-tune the model to ignore these. Our system significantly improves resistance to prompt injection attacks, with little or no impact on utility. Our code is released at https://github.com/Sizhe-Chen/StruQ.",
+      "authors": [
+        "Sizhe Chen",
+        "Julien Piet",
+        "Chawin Sitawarin",
+        "David Wagner"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR"
+      ],
+      "comment": "To appear at USENIX Security Symposium 2025. Key words: prompt injection defense, LLM security, LLM-integrated applications",
+      "pdfLink": "https://arxiv.org/pdf/2402.06363v2",
+      "absLink": "https://arxiv.org/abs/2402.06363v2",
+      "baseArxivID": "2402.06363",
+      "latestVersion": "v2",
+      "authorsRaw": "Sizhe Chen, Julien Piet, Chawin Sitawarin, David Wagner",
+      "updateDate": "2024-09-25T19:48:39Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2402.06363v2",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2402.06363v2",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2512.12583v1",
+      "extractedID": "2512.12583v1",
+      "updated": "2025-12-14T07:35:32Z",
+      "published": "2025-12-14T07:35:32Z",
+      "title": "Detecting Prompt Injection Attacks Against Application Using Classifiers",
+      "summary": "Prompt injection attacks can compromise the security and stability of critical systems, from infrastructure to large web applications. This work curates and augments a prompt injection dataset based on the HackAPrompt Playground Submissions corpus and trains several classifiers, including LSTM, feed forward neural networks, Random Forest, and Naive Bayes, to detect malicious prompts in LLM integrated web applications. The proposed approach improves prompt injection detection and mitigation, helping protect targeted applications and systems.",
+      "authors": [
+        "Safwan Shaheer",
+        "G. M. Refatul Islam",
+        "Mohammad Rafid Hamid",
+        "Md. Abrar Faiaz Khan",
+        "Md. Omar Faruk",
+        "Yaseen Nur"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "comment": "9 pages, X figures; undergraduate research project on detecting prompt injection attacks against LLM integrated web applications using classical machine learning and neural classifiers",
+      "pdfLink": "https://arxiv.org/pdf/2512.12583v1",
+      "absLink": "https://arxiv.org/abs/2512.12583v1",
+      "baseArxivID": "2512.12583",
+      "latestVersion": "v1",
+      "authorsRaw": "Safwan Shaheer, G. M. Refatul Islam, Mohammad Rafid Hamid, Md. Abrar Faiaz Khan, Md. Omar Faruk, Yaseen Nur",
+      "updateDate": "2025-12-14T07:35:32Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2512.12583v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2512.12583v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2502.13141v2",
+      "extractedID": "2502.13141v2",
+      "updated": "2026-10-01T17:30:02Z",
+      "published": "2025-02-18T18:59:00Z",
+      "title": "UniGuardian: A Unified Defense for Detecting Prompt Injection, Backdoor Attacks and Adversarial Attacks in Large Language Models",
+      "summary": "Large Language Models (LLMs) are vulnerable to attacks like prompt injection, backdoor attacks, and adversarial attacks, which manipulate prompts or models to generate harmful outputs. In this paper, departing from traditional deep learning attack paradigms, we explore their intrinsic relationship and collectively term them Prompt Trigger Attacks (PTA). This raises a key question: Given a prompt, can we tell whether a hidden trigger is steering the model's behavior? We propose UniGuardian, to the best of our knowledge the first training-free LLM detector to jointly detect successfully activated prompt injection, backdoor, and adversarial attacks without knowing the attack type. Its shared mechanism measures how structured prompt perturbations shift the model's output distribution. Additionally, we introduce a single-forward strategy to optimize the detection pipeline, enabling simultaneous attack detection and text generation within a shared batched forward pass at each decoding step. Our experiments confirm that UniGuardian accurately and efficiently identifies trigger-activated prompts in LLMs.",
+      "authors": [
+        "Huawei Lin",
+        "Yingjie Lao",
+        "Tony Geng",
+        "Tan Yu",
+        "Weijie Zhao"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CL",
+      "category": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": "25 Pages, 13 Figures, 11 Tables. Accepted to Findings of AACL-IJCNLP 2026. Keywords: Attack Defending, Security, Prompt Injection, Backdoor Attacks, Adversarial Attacks, Prompt Trigger Attacks",
+      "pdfLink": "https://arxiv.org/pdf/2502.13141v2",
+      "absLink": "https://arxiv.org/abs/2502.13141v2",
+      "baseArxivID": "2502.13141",
+      "latestVersion": "v2",
+      "authorsRaw": "Huawei Lin, Yingjie Lao, Tony Geng, Tan Yu, Weijie Zhao",
+      "updateDate": "2026-10-01T17:30:02Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2502.13141v2",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2502.13141v2",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a0790056a7ae101b80b6d0c",
+      "id": "https://arxiv.org/abs/2507.13169v1",
+      "extractedID": "2507.13169v1",
+      "updated": "2025-07-17T14:33:36Z",
+      "published": "2025-07-17T14:33:36Z",
+      "title": "Prompt Injection 2.0: Hybrid AI Threats",
+      "summary": "Prompt injection attacks, where malicious input is designed to manipulate AI systems into ignoring their original instructions and following unauthorized commands instead, were first discovered by Preamble, Inc. in May 2022 and responsibly disclosed to OpenAI. Over the last three years, these attacks have continued to pose a critical security threat to LLM-integrated systems. The emergence of agentic AI systems, where LLMs autonomously perform multistep tasks through tools and coordination with other agents, has fundamentally transformed the threat landscape. Modern prompt injection attacks can now combine with traditional cybersecurity exploits to create hybrid threats that systematically evade traditional security controls. This paper presents a comprehensive analysis of Prompt Injection 2.0, examining how prompt injections integrate with Cross-Site Scripting (XSS), Cross-Site Request Forgery (CSRF), and other web security vulnerabilities to bypass traditional security measures. We build upon Preamble's foundational research and mitigation technologies, evaluating them against contemporary threats, including AI worms, multi-agent infections, and hybrid cyber-AI attacks. Our analysis incorporates recent benchmarks that demonstrate how traditional web application firewalls, XSS filters, and CSRF tokens fail against AI-enhanced attacks. We also present architectural solutions that combine prompt isolation, runtime security, and privilege separation with novel threat detection capabilities.",
+      "authors": [
+        "Jeremy McHugh",
+        "Kristina \u0160ekrst",
+        "Jon Cefalu"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2507.13169v1",
+      "absLink": "https://arxiv.org/abs/2507.13169v1",
+      "baseArxivID": "2507.13169",
+      "latestVersion": "v1",
+      "submitter": "Jeremy McHugh",
+      "authorsRaw": "Jeremy McHugh, Kristina \\v{S}ekrst, and Jon Cefalu",
+      "authorsParsed": [
+        [
+          "McHugh",
+          "Jeremy",
+          ""
+        ],
+        [
+          "\u0160ekrst",
+          "Kristina",
+          ""
+        ],
+        [
+          "Cefalu",
+          "Jon",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-07-17T14:33:36Z"
+        }
+      ],
+      "updateDate": "2025-07-18T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2507.13169v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2507.13169v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a0792fb6a7ae101b80ca68c",
+      "id": "https://arxiv.org/abs/2501.15145v2",
+      "extractedID": "2501.15145v2",
+      "updated": "2025-04-12T02:58:59Z",
+      "published": "2025-01-25T09:03:19Z",
+      "title": "PromptShield: Deployable Detection for Prompt Injection Attacks",
+      "summary": "Application designers have moved to integrate large language models (LLMs) into their products. However, many LLM-integrated applications are vulnerable to prompt injections. While attempts have been made to address this problem by building prompt injection detectors, many are not yet suitable for practical deployment. To support research in this area, we introduce PromptShield, a benchmark for training and evaluating deployable prompt injection detectors. Our benchmark is carefully curated and includes both conversational and application-structured data. In addition, we use insights from our curation process to fine-tune a new prompt injection detector that achieves significantly higher performance in the low false positive rate (FPR) evaluation regime compared to prior schemes. Our work suggests that careful curation of training data and larger models can contribute to strong detector performance.",
+      "authors": [
+        "Dennis Jacob",
+        "Hend Alzahrani",
+        "Zhanhao Hu",
+        "Basel Alomair",
+        "David Wagner"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR"
+      ],
+      "comment": "ACM CODASPY 2025; extended technical report",
+      "pdfLink": "https://arxiv.org/pdf/2501.15145v2",
+      "absLink": "https://arxiv.org/abs/2501.15145v2",
+      "baseArxivID": "2501.15145",
+      "latestVersion": "v2",
+      "submitter": "Dennis Jacob",
+      "authorsRaw": "Dennis Jacob, Hend Alzahrani, Zhanhao Hu, Basel Alomair, David Wagner",
+      "authorsParsed": [
+        [
+          "Jacob",
+          "Dennis",
+          ""
+        ],
+        [
+          "Alzahrani",
+          "Hend",
+          ""
+        ],
+        [
+          "Hu",
+          "Zhanhao",
+          ""
+        ],
+        [
+          "Alomair",
+          "Basel",
+          ""
+        ],
+        [
+          "Wagner",
+          "David",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-01-25T09:03:19Z"
+        },
+        {
+          "version": "v2",
+          "created": "2025-04-12T02:58:59Z"
+        }
+      ],
+      "updateDate": "2025-04-15T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2501.15145v2",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2501.15145v2",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a06bbfb23e6a6fcc3618e14",
+      "id": "https://arxiv.org/abs/2511.15759v1",
+      "extractedID": "2511.15759v1",
+      "updated": "2025-11-19T10:00:54Z",
+      "published": "2025-11-19T10:00:54Z",
+      "title": "Securing AI Agents Against Prompt Injection Attacks",
+      "summary": "Retrieval-augmented generation (RAG) systems have become widely used for enhancing large language model capabilities, but they introduce significant security vulnerabilities through prompt injection attacks. We present a comprehensive benchmark for evaluating prompt injection risks in RAG-enabled AI agents and propose a multi-layered defense framework. Our benchmark includes 847 adversarial test cases across five attack categories: direct injection, context manipulation, instruction override, data exfiltration, and cross-context contamination. We evaluate three defense mechanisms: content filtering with embedding-based anomaly detection, hierarchical system prompt guardrails, and multi-stage response verification, across seven state-of-the-art language models. Our combined framework reduces successful attack rates from 73.2% to 8.7% while maintaining 94.3% of baseline task performance. We release our benchmark dataset and defense implementation to support future research in AI agent security.",
+      "authors": [
+        "Badrinath Ramakrishnan",
+        "Akshaya Balaji"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2511.15759v1",
+      "absLink": "https://arxiv.org/abs/2511.15759v1",
+      "baseArxivID": "2511.15759",
+      "latestVersion": "v1",
+      "submitter": "Akshaya Balaji",
+      "authorsRaw": "Badrinath Ramakrishnan and Akshaya Balaji",
+      "authorsParsed": [
+        [
+          "Ramakrishnan",
+          "Badrinath",
+          ""
+        ],
+        [
+          "Balaji",
+          "Akshaya",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-11-19T10:00:54Z"
+        }
+      ],
+      "updateDate": "2025-11-21T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2511.15759v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2511.15759v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a06e6c223e6a6fcc3621ad7",
+      "id": "https://arxiv.org/abs/2505.11717v4",
+      "extractedID": "2505.11717v4",
+      "updated": "2025-10-17T01:52:39Z",
+      "published": "2025-05-16T22:00:26Z",
+      "title": "WebInject: Prompt Injection Attack to Web Agents",
+      "summary": "Multi-modal large language model (MLLM)-based web agents interact with webpage environments by generating actions based on screenshots of the webpages. In this work, we propose WebInject, a prompt injection attack that manipulates the webpage environment to induce a web agent to perform an attacker-specified action. Our attack adds a perturbation to the raw pixel values of the rendered webpage. After these perturbed pixels are mapped into a screenshot, the perturbation induces the web agent to perform the attacker-specified action. We formulate the task of finding the perturbation as an optimization problem. A key challenge in solving this problem is that the mapping between raw pixel values and screenshot is non-differentiable, making it difficult to backpropagate gradients to the perturbation. To overcome this, we train a neural network to approximate the mapping and apply projected gradient descent to solve the reformulated optimization problem. Extensive evaluation on multiple datasets shows that WebInject is highly effective and significantly outperforms baselines.",
+      "authors": [
+        "Xilong Wang",
+        "John Bloch",
+        "Zedian Shao",
+        "Yuepeng Hu",
+        "Shuyan Zhou",
+        "Neil Zhenqiang Gong"
+      ],
+      "doi": "",
+      "journalRef": "The 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP 2025)",
+      "primaryCategory": "cs.LG",
+      "category": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "comment": "Appeared in EMNLP 2025 main conference. To better understand prompt injection attacks, see https://people.duke.edu/~zg70/code/PromptInjection.pdf",
+      "pdfLink": "https://arxiv.org/pdf/2505.11717v4",
+      "absLink": "https://arxiv.org/abs/2505.11717v4",
+      "baseArxivID": "2505.11717",
+      "latestVersion": "v4",
+      "submitter": "Xilong Wang",
+      "authorsRaw": "Xilong Wang, John Bloch, Zedian Shao, Yuepeng Hu, Shuyan Zhou, Neil Zhenqiang Gong",
+      "authorsParsed": [
+        [
+          "Wang",
+          "Xilong",
+          ""
+        ],
+        [
+          "Bloch",
+          "John",
+          ""
+        ],
+        [
+          "Shao",
+          "Zedian",
+          ""
+        ],
+        [
+          "Hu",
+          "Yuepeng",
+          ""
+        ],
+        [
+          "Zhou",
+          "Shuyan",
+          ""
+        ],
+        [
+          "Gong",
+          "Neil Zhenqiang",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-05-16T22:00:26Z"
+        },
+        {
+          "version": "v2",
+          "created": "2025-08-27T13:07:40Z"
+        },
+        {
+          "version": "v3",
+          "created": "2025-08-29T16:16:44Z"
+        },
+        {
+          "version": "v4",
+          "created": "2025-10-17T01:52:39Z"
+        }
+      ],
+      "updateDate": "2025-10-20T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2505.11717v4",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2505.11717v4",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a078ff06a7ae101b80b6440",
+      "id": "https://arxiv.org/abs/2507.15219v1",
+      "extractedID": "2507.15219v1",
+      "updated": "2025-07-21T03:41:44Z",
+      "published": "2025-07-21T03:41:44Z",
+      "title": "PromptArmor: Simple yet Effective Prompt Injection Defenses",
+      "summary": "Despite their potential, recent research has demonstrated that LLM agents are vulnerable to prompt injection attacks, where malicious prompts are injected into the agent's input, causing it to perform an attacker-specified task rather than the intended task provided by the user. In this paper, we present PromptArmor, a simple yet effective defense against prompt injection attacks. Specifically, PromptArmor prompts an off-the-shelf LLM to detect and remove potential injected prompts from the input before the agent processes it. Our results show that PromptArmor can accurately identify and remove injected prompts. For example, using GPT-4o, GPT-4.1, or o4-mini, PromptArmor achieves both a false positive rate and a false negative rate below 1% on the AgentDojo benchmark. Moreover, after removing injected prompts with PromptArmor, the attack success rate drops to below 1%. We also demonstrate PromptArmor's effectiveness against adaptive attacks and explore different strategies for prompting an LLM. We recommend that PromptArmor be adopted as a standard baseline for evaluating new defenses against prompt injection attacks.",
+      "authors": [
+        "Tianneng Shi",
+        "Kaijie Zhu",
+        "Zhun Wang",
+        "Yuqi Jia",
+        "Will Cai",
+        "Weida Liang",
+        "Haonan Wang",
+        "Hend Alzahrani",
+        "Joshua Lu",
+        "Kenji Kawaguchi",
+        "Basel Alomair",
+        "Xuandong Zhao",
+        "William Yang Wang",
+        "Neil Gong",
+        "Wenbo Guo",
+        "Dawn Song"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2507.15219v1",
+      "absLink": "https://arxiv.org/abs/2507.15219v1",
+      "baseArxivID": "2507.15219",
+      "latestVersion": "v1",
+      "submitter": "Tianneng Shi",
+      "authorsRaw": "Tianneng Shi, Kaijie Zhu, Zhun Wang, Yuqi Jia, Will Cai, Weida Liang, Haonan Wang, Hend Alzahrani, Joshua Lu, Kenji Kawaguchi, Basel Alomair, Xuandong Zhao, William Yang Wang, Neil Gong, Wenbo Guo, Dawn Song",
+      "authorsParsed": [
+        [
+          "Shi",
+          "Tianneng",
+          ""
+        ],
+        [
+          "Zhu",
+          "Kaijie",
+          ""
+        ],
+        [
+          "Wang",
+          "Zhun",
+          ""
+        ],
+        [
+          "Jia",
+          "Yuqi",
+          ""
+        ],
+        [
+          "Cai",
+          "Will",
+          ""
+        ],
+        [
+          "Liang",
+          "Weida",
+          ""
+        ],
+        [
+          "Wang",
+          "Haonan",
+          ""
+        ],
+        [
+          "Alzahrani",
+          "Hend",
+          ""
+        ],
+        [
+          "Lu",
+          "Joshua",
+          ""
+        ],
+        [
+          "Kawaguchi",
+          "Kenji",
+          ""
+        ],
+        [
+          "Alomair",
+          "Basel",
+          ""
+        ],
+        [
+          "Zhao",
+          "Xuandong",
+          ""
+        ],
+        [
+          "Wang",
+          "William Yang",
+          ""
+        ],
+        [
+          "Gong",
+          "Neil",
+          ""
+        ],
+        [
+          "Guo",
+          "Wenbo",
+          ""
+        ],
+        [
+          "Song",
+          "Dawn",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-07-21T03:41:44Z"
+        }
+      ],
+      "updateDate": "2025-07-22T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2507.15219v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2507.15219v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    }
+  ],
+  "bySource": {
+    "arxiv": {
+      "count": 10,
+      "hasMore": true
+    }
+  },
+  "sources": [
+    "arxiv"
+  ],
+  "pagination": {
+    "page": 0,
+    "limit": 5,
+    "hasMore": true,
+    "nextPage": 1
+  }
+}

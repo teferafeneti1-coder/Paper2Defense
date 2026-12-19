@@ -1,0 +1,1105 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paper2Defense — Literature-Grounded Cybersecurity Defense</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F3D8',
+        'on-success-container': '#0B461C',
+        'warning': '#8A5300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C7',
+        'on-warning-container': '#5C3600',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#565F70',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E0F5',
+        'light-on-secondary-container': '#131C2B',
+        'light-tertiary': '#321C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#4F2F00',
+        'light-on-tertiary-container': '#FFDDB9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1B1E',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1E',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#AEC7F7',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Hubot Sans"', 'sans-serif'],
+        'headline': ['"Hubot Sans"', 'sans-serif'],
+        'title': ['"Hubot Sans"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '15px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Hubot+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top App Bar -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+    <div class="flex items-center gap-gutter-md">
+      <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">shield_lock</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Paper2Defense</span>
+          <span class="px-gutter-sm py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">ScholarXIV</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Literature-grounded cybersecurity defense &amp; citation synthesis</p>
+      </div>
+    </div>
+
+    <!-- Mode Toggle & Data Source Indicator -->
+    <div class="flex flex-wrap items-center gap-gutter-md">
+      <div class="flex items-center gap-gutter-xs bg-light-surface-container p-gutter-xs rounded border border-light-outline-variant" role="group" aria-label="Data source mode">
+        <button id="btn-mode-live" type="button" onclick="setDataMode(false)" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change text-light-on-surface-variant hover:text-light-on-surface">
+          <span data-design-text-token="label-sm">Live Mode</span>
+        </button>
+        <button id="btn-mode-demo" type="button" onclick="setDataMode(true)" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change bg-light-primary text-light-on-primary">
+          <span data-design-text-token="label-sm">Cached Demo Mode</span>
+        </button>
+      </div>
+
+      <!-- Active Data Source Badge -->
+      <span id="data-source-badge" data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">offline_pin</span>
+        <span id="data-source-label" data-design-text-token="label-sm">Cached Demo Mode (Offline)</span>
+      </span>
+
+      <button id="btn-toggle-logs" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="toggleTransparencyPanel()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">fact_check</span>
+        <span data-design-text-token="label-lg">Transparency Log</span>
+        <span id="log-count-badge" class="px-gutter-xs py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">3</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main 3-Column Workspace -->
+  <div class="flex-1 grid grid-cols-1 lg:grid-cols-12">
+
+    <!-- Left Rail: Offline Threat Topics, Collections & MCP Tools -->
+    <aside class="lg:col-span-3 bg-light-surface-container-low border-r border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Pre-loaded Offline Threat Topics -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Showcase Threat Topics</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3 cached</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- Topic 1 -->
+          <div role="button" tabindex="0" onclick="loadThreatTopic(&#39;prompt_injection_llm&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface-container-lowest border border-light-primary p-gutter-md flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-lowest">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Prompt Injection &amp; LLM Agents</span>
+              <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">arrow_forward</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">MITRE ATLAS • Tool-use sandboxing</p>
+          </div>
+
+          <!-- Topic 2 -->
+          <div role="button" tabindex="0" onclick="loadThreatTopic(&#39;supply_chain_sbom&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change hover:border-light-primary">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Supply Chain &amp; SBOM Attestation</span>
+              <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">SLSA • Dependency confusion</p>
+          </div>
+
+          <!-- Topic 3 -->
+          <div role="button" tabindex="0" onclick="loadThreatTopic(&#39;ransomware_edr_evasion&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change hover:border-light-primary">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Ransomware &amp; EDR Evasion</span>
+              <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ATT&amp;CK • Telemetry hardening</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Auto-Saved ScholarXIV Collections -->
+      <section class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Saved Collections</h2>
+          <span id="collection-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">1 active</span>
+        </div>
+        <div id="collections-list" class="flex flex-col gap-gutter-xs">
+          <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">folder_special</span>
+              <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Paper2Defense — Active Briefs</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- MCP Agent & Router Controls -->
+      <section class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <h2 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">MCP &amp; Model Router</h2>
+        <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-sm">
+          <label for="router-model-select" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Synthesis Model (/api/v1/router)</label>
+          <select id="router-model-select" class="w-full rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-sm py-gutter-xs px-gutter-sm">
+            <option value="openai/gpt-oss-120b">openai/gpt-oss-120b</option>
+            <option value="openai/gpt-oss-20b">openai/gpt-oss-20b</option>
+            <option value="llama-3.3-70b-versatile">llama-3.3-70b-versatile</option>
+          </select>
+          <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+            <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">search_papers</span>
+            <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">lookup_paper</span>
+            <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">export_citation</span>
+          </div>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Center Workspace: Search, Defense Synthesis & Literature Cards -->
+    <main class="lg:col-span-6 p-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Search & Filter Bar -->
+      <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex flex-col sm:flex-row gap-gutter-sm">
+          <div class="flex-1 relative">
+            <input id="search-input" type="text" value="prompt injection LLM agent defense" placeholder="Search arXiv &amp; external indexes (e.g. CVE, SBOM, prompt injection)..." class="w-full rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+          </div>
+          <button id="btn-search" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="runSearch()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">search</span>
+            <span data-design-text-token="label-lg">Search Literature</span>
+          </button>
+          <button id="btn-solve-3d" type="button" onclick="solvePipeline()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">view_in_ar</span>
+            <span data-design-text-token="label-lg">Solve Case in 3D</span>
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md text-body-sm text-light-on-surface-variant">
+          <label class="flex items-center gap-gutter-xs">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Sort:</span>
+            <select id="sort-by" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-sm py-1 px-gutter-sm">
+              <option value="relevance">Relevance</option>
+              <option value="publishedDate">Published Date</option>
+              <option value="citations">Citations</option>
+            </select>
+          </label>
+          <label class="flex items-center gap-gutter-xs">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Order:</span>
+            <select id="sort-order" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-sm py-1 px-gutter-sm">
+              <option value="desc">Descending</option>
+              <option value="asc">Ascending</option>
+            </select>
+          </label>
+          <label class="flex items-center gap-gutter-xs">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Max:</span>
+            <select id="max-results" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-sm py-1 px-gutter-sm">
+              <option value="5">5 papers</option>
+              <option value="10">10 papers</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <!-- Defense Brief Synthesis Card -->
+      <section id="defense-brief-card" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div>
+            <h1 id="brief-title" class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md">
+              Defense Brief: Indirect Prompt Injection in LLM Tool-Use Agents
+            </h1>
+            <p id="brief-subtitle" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Grounded in 3 peer-reviewed papers • Auto-saved to ScholarXIV Collection
+            </p>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-error-container text-light-on-error-container font-label text-label-sm" data-design-text-token="label-sm">
+            High Severity • ATLAS AML.T0051
+          </span>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="rounded bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Recommended Mitigations</h3>
+            <ul id="brief-mitigations" class="list-disc pl-gutter-md font-body text-body-md text-light-on-surface-variant flex flex-col gap-gutter-xs">
+              <li>Enforce privilege separation between untrusted RAG retrieval and privileged tool execution [arXiv:2402.11892].</li>
+              <li>Apply structured spot-lighting &amp; taint tracking on external tool outputs [arXiv:2403.09120].</li>
+            </ul>
+          </div>
+          <div class="rounded bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Detection &amp; Telemetry</h3>
+            <ul id="brief-telemetry" class="list-disc pl-gutter-md font-body text-body-md text-light-on-surface-variant flex flex-col gap-gutter-xs">
+              <li>Monitor anomalous tool-call parameter drift against user intent embeddings.</li>
+              <li>Log all MCP tool invocations with immutable request parameters and paper provenance.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Retrieved Papers List -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between flex-wrap gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Grounded Literature</h2>
+          <div class="flex items-center gap-gutter-md">
+            <div class="flex items-center gap-gutter-xs bg-light-surface-container p-gutter-xs rounded border border-light-outline-variant" role="group" aria-label="Literature view">
+              <button id="btn-view-list" type="button" onclick="setLiteratureView('list')" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change bg-light-primary text-light-on-primary">
+                <span data-design-text-token="label-sm">List View</span>
+              </button>
+              <button id="btn-view-3d" type="button" onclick="setLiteratureView('3d')" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change text-light-on-surface-variant hover:text-light-on-surface">
+                <span data-design-text-token="label-sm">3D Graph</span>
+              </button>
+            </div>
+            <span id="results-meta" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3 papers • Cached Demo</span>
+          </div>
+        </div>
+
+        <div id="papers-list" class="flex flex-col gap-gutter-md">
+          <!-- Paper 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div class="flex-1">
+                <h3 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">
+                  Defending Tool-Augmented LLMs via Capability Sandboxing and Taint Tracking
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  E. Bagdasarian, V. Shmatikov • arXiv:2402.11892 • 2024
+                </p>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-sm bg-success-container text-on-success-container font-mono text-mono-sm" data-design-text-token="mono-sm">
+                Full Text
+              </span>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Demonstrates that dual-LLM isolation combined with explicit capability tokens prevents indirect prompt injection from exfiltrating sensitive workspace context across 14 agent benchmarks.
+            </p>
+            <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Citations: 84 • Saved to Collection</span>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" onclick="exportPaperCitation(&#39;2402.11892&#39;, &#39;bibtex&#39;)" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-sm">BibTeX</span>
+                </button>
+                <button type="button" onclick="exportPaperCitation(&#39;2402.11892&#39;, &#39;apa&#39;)" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-sm">APA</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Paper 2 (403 Fallback Example) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div class="flex-1">
+                <h3 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">
+                  Spotlighting: Defending Against Indirect Prompt Injection with Delimiting
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  K. Hines, G. Lopez, M. Hall • arXiv:2403.09120 • 2024
+                </p>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-sm bg-warning-container text-on-warning-container font-mono text-mono-sm" data-design-text-token="mono-sm">
+                Abstract Fallback (403)
+              </span>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Introduces datamarking and encoding transformations on untrusted external documents, reducing attack success rates from 52% to under 2% without degrading downstream task accuracy.
+            </p>
+            <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Citations: 112 • Saved to Collection</span>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" onclick="exportPaperCitation(&#39;2403.09120&#39;, &#39;bibtex&#39;)" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-sm">BibTeX</span>
+                </button>
+                <button type="button" onclick="exportPaperCitation(&#39;2403.09120&#39;, &#39;apa&#39;)" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-sm">APA</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+        </div>
+
+        <!-- 3D Knowledge Graph view -->
+        <div id="papers-3d" hidden class="relative rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden" style="height:640px">
+          <div id="scene-3d-hint" class="absolute left-gutter-md top-gutter-xs font-mono text-mono-sm text-light-on-surface-variant pointer-events-none" data-design-text-token="mono-sm">
+            Drag to orbit • Scroll to zoom • Click a paper node for details
+          </div>
+          <div class="absolute right-gutter-md top-gutter-xs flex flex-wrap gap-gutter-xs pointer-events-none">
+            <span class="px-gutter-xs py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">● papers</span>
+            <span class="px-gutter-xs py-0.5 rounded-sm bg-success-container text-on-success-container font-mono text-mono-sm" data-design-text-token="mono-sm">● mitigations</span>
+            <span class="px-gutter-xs py-0.5 rounded-sm bg-warning-container text-on-warning-container font-mono text-mono-sm" data-design-text-token="mono-sm">● telemetry</span>
+          </div>
+          <div id="scene-3d-info" hidden class="absolute left-gutter-md bottom-gutter-md right-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 id="scene-3d-title" class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm"></h3>
+            <p id="scene-3d-meta" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm"></p>
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <button id="scene-3d-bibtex" type="button" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">
+                <span data-design-text-token="label-sm">BibTeX</span>
+              </button>
+              <button id="scene-3d-apa" type="button" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">
+                <span data-design-text-token="label-sm">APA</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Right Inspector: Citation Export & Transparency Log -->
+    <aside id="transparency-panel" class="lg:col-span-3 bg-light-surface-container-low border-l border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Citation Preview -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Citation Export</h2>
+          <span id="citation-format-label" class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">BibTeX</span>
+        </div>
+        <pre id="citation-output" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm font-mono text-mono-sm text-light-on-surface overflow-x-auto whitespace-pre-wrap">@article{bagdasarian2024defending,
+  title={Defending Tool-Augmented LLMs via Capability Sandboxing},
+  author={Bagdasarian, Eugene and Shmatikov, Vitaly},
+  journal={arXiv preprint arXiv:2402.11892},
+  year={2024}
+}</pre>
+      </section>
+
+      <!-- Structured Transparency Log -->
+      <section class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-sm text-light-on-surface" data-design-text-token="title-sm">Transparency Log</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Per-request audit</span>
+        </div>
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface-variant">
+                  <span data-design-text-token="label-sm">Endpoint / Tool</span>
+                </th>
+                <th scope="col" class="px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface-variant">
+                  <span data-design-text-token="label-sm">Paper IDs</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="transparency-log-body" class="divide-y divide-light-outline-variant">
+              <tr>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface">
+                  <span data-design-text-token="mono-sm">POST /api/v1/papers/search</span>
+                </td>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                  <span data-design-text-token="mono-sm">2402.11892, 2403.09120</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface">
+                  <span data-design-text-token="mono-sm">GET /api/v1/papers/2403.09120</span>
+                </td>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                  <span data-design-text-token="mono-sm">403 fallback</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface">
+                  <span data-design-text-token="mono-sm">POST /api/v1/collections</span>
+                </td>
+                <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                  <span data-design-text-token="mono-sm">col_p2d_01</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <script>
+    let isDemoMode = true;
+
+    function setDataMode(demo) {
+      isDemoMode = demo;
+      const btnLive = document.getElementById('btn-mode-live');
+      const btnDemo = document.getElementById('btn-mode-demo');
+      const badge = document.getElementById('data-source-badge');
+      const label = document.getElementById('data-source-label');
+
+      if (demo) {
+        btnDemo.className = 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change bg-light-primary text-light-on-primary';
+        btnLive.className = 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change text-light-on-surface-variant hover:text-light-on-surface';
+        badge.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm';
+        label.textContent = 'Cached Demo Mode (Offline)';
+      } else {
+        btnLive.className = 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change bg-light-primary text-light-on-primary';
+        btnDemo.className = 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change text-light-on-surface-variant hover:text-light-on-surface';
+        badge.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container font-label text-label-sm';
+        label.textContent = 'Live ScholarXIV API';
+      }
+    }
+
+    function toggleTransparencyPanel() {
+      const panel = document.getElementById('transparency-panel');
+      if (panel) panel.hidden = !panel.hidden;
+    }
+
+    function setLiteratureView(view) {
+      const btnList = document.getElementById('btn-view-list');
+      const btn3d = document.getElementById('btn-view-3d');
+      const papersList = document.getElementById('papers-list');
+      const scene = document.getElementById('papers-3d');
+      const active = 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change bg-light-primary text-light-on-primary';
+      const inactive = 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change text-light-on-surface-variant hover:text-light-on-surface';
+      const is3d = view === '3d';
+      btnList.className = is3d ? inactive : active;
+      btn3d.className = is3d ? active : inactive;
+      papersList.hidden = is3d;
+      scene.hidden = !is3d;
+      if (is3d && window.P2D3D) window.P2D3D.activate();
+    }
+
+    async function runSearch() {
+      const query = document.getElementById('search-input').value.trim();
+      if (!query) return;
+      const sortBy = document.getElementById('sort-by').value;
+      const sortOrder = document.getElementById('sort-order').value;
+      const maxResults = parseInt(document.getElementById('max-results').value, 10);
+      const synthesisModel = document.getElementById('router-model-select')?.value || undefined;
+
+      try {
+        const res = await fetch('/api/search', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            searchFilterString: query,
+            maxResults,
+            sortBy,
+            sortOrder,
+            demoMode: isDemoMode,
+            synthesisModel
+          })
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        renderSearchResults(data);
+        const hint = document.getElementById('scene-3d-hint');
+        if (hint) hint.textContent = 'Drag to orbit • Scroll to zoom • Click a paper node for details';
+        refreshLogs();
+      } catch (_err) {
+        // Static canvas preview fallback: keep pre-rendered sample data
+      }
+    }
+
+    async function solvePipeline() {
+      const query = document.getElementById('search-input').value.trim() || 'AI based malware attack';
+      const synthesisModel = document.getElementById('router-model-select')?.value || undefined;
+      try {
+        const res = await fetch('/api/pipeline', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ searchFilterString: query, demoMode: isDemoMode, synthesisModel })
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        setLiteratureView('3d');
+        if (window.P2D3D) window.P2D3D.showPipeline(data);
+        const hint = document.getElementById('scene-3d-hint');
+        if (hint) hint.textContent = data.synthesis === 'llm'
+          ? `LLM-synthesized case timeline • grounded in retrieved papers • click nodes for evidence`
+          : 'Template case timeline • grounded in retrieved papers • click nodes for evidence';
+        refreshLogs();
+      } catch (_err) {
+        // Static canvas preview fallback
+      }
+    }
+
+    async function loadThreatTopic(topicId) {
+      try {
+        const res = await fetch(`/api/demo-topics/${encodeURIComponent(topicId)}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        document.getElementById('search-input').value = data.query || topicId;
+        renderSearchResults(data);
+        refreshLogs();
+      } catch (_err) {
+        // Static canvas preview fallback
+      }
+    }
+
+    async function exportPaperCitation(paperId, format) {
+      document.getElementById('citation-format-label').textContent = format.toUpperCase();
+      try {
+        const res = await fetch('/api/citations', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ paperIds: [paperId], format, demoMode: isDemoMode })
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        document.getElementById('citation-output').textContent = data.citation || '';
+        refreshLogs();
+      } catch (_err) {
+        // Static canvas preview fallback
+      }
+    }
+
+    function renderSearchResults(data) {
+      const container = document.getElementById('papers-list');
+      const meta = document.getElementById('results-meta');
+      if (data.defenseBrief) {
+        document.getElementById('brief-title').textContent = data.defenseBrief.title || 'Defense Brief';
+        document.getElementById('brief-subtitle').textContent = data.defenseBrief.subtitle || '';
+        document.getElementById('brief-mitigations').innerHTML = (data.defenseBrief.mitigations || [])
+          .map((m) => `<li>${escapeHtml(m)}</li>`).join('');
+        document.getElementById('brief-telemetry').innerHTML = (data.defenseBrief.telemetry || [])
+          .map((t) => `<li>${escapeHtml(t)}</li>`).join('');
+      }
+      const papers = data.papers || [];
+      const synthesisLabel = data.synthesis === 'llm' ? ' • LLM synthesis' : ' • Template synthesis';
+      meta.textContent = `${papers.length} papers • ${data.sourceMode === 'live' ? 'Live ScholarXIV' : 'Cached Demo'}${synthesisLabel}`;
+      if (!papers.length) return;
+      container.innerHTML = papers.map((p) => `
+        <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+            <div class="flex-1">
+              <h3 class="font-headline text-title-sm text-light-on-surface">${escapeHtml(p.title)}</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml((p.authors || []).join(', '))} • ${escapeHtml(p.paperId)} • ${escapeHtml(String(p.year || ''))}</p>
+            </div>
+            <span class="px-gutter-sm py-0.5 rounded-sm ${p.fullTextFallback ? 'bg-warning-container text-on-warning-container' : 'bg-success-container text-on-success-container'} font-mono text-mono-sm">
+              ${p.fullTextFallback ? 'Abstract Fallback (403)' : 'Full Text'}
+            </span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">${escapeHtml(p.abstract || '')}</p>
+          <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Citations: ${p.citationCount ?? 0} • Saved to Collection</span>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="exportPaperCitation('${escapeHtml(p.paperId)}', 'bibtex')" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">BibTeX</button>
+              <button type="button" onclick="exportPaperCitation('${escapeHtml(p.paperId)}', 'apa')" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">APA</button>
+            </div>
+          </footer>
+        </article>
+      `).join('');
+      if (window.P2D3D) window.P2D3D.update(data);
+    }
+
+    async function refreshLogs() {
+      try {
+        const res = await fetch('/api/logs');
+        if (!res.ok) return;
+        const data = await res.json();
+        const logs = data.logs || [];
+        document.getElementById('log-count-badge').textContent = String(logs.length);
+        const tbody = document.getElementById('transparency-log-body');
+        tbody.innerHTML = logs.slice(-8).reverse().map((l) => `
+          <tr>
+            <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface">${escapeHtml(l.endpoint_or_tool)}</td>
+            <td class="px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${escapeHtml((l.paper_ids_returned || []).join(', ') || l.status)}</td>
+          </tr>
+        `).join('');
+      } catch (_err) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+  </script>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    const COLORS = {
+      bg: '#FAF9FD', primary: 0x002046, paper: 0x1B365D,
+      mitigation: 0x146C2E, telemetry: 0x8A5300, edge: 0xC4C6CF
+    };
+    const container = document.getElementById('papers-3d');
+    const infoPanel = document.getElementById('scene-3d-info');
+    const infoTitle = document.getElementById('scene-3d-title');
+    const infoMeta = document.getElementById('scene-3d-meta');
+
+    let renderer = null, scene, camera, controls, group, ready = false;
+    let paperMeshes = [], selected = null, lastData = null, downAt = null;
+    let pipelinePath = [], pipelineMarker = null, pipelineT = 0;
+    const origin = new THREE.Vector3(0, 0, 0);
+    const raycaster = new THREE.Raycaster();
+    const ndc = new THREE.Vector2();
+
+    function init() {
+      renderer = new THREE.WebGLRenderer({ antialias: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.domElement.style.display = 'block';
+      container.appendChild(renderer.domElement);
+      scene = new THREE.Scene();
+      scene.background = new THREE.Color(COLORS.bg);
+      camera = new THREE.PerspectiveCamera(50, 1, 0.1, 300);
+      camera.position.set(0, 5, 16);
+      controls = new OrbitControls(camera, renderer.domElement);
+      controls.enableDamping = true;
+      scene.add(new THREE.AmbientLight(0xffffff, 0.9));
+      const dir = new THREE.DirectionalLight(0xffffff, 0.8);
+      dir.position.set(8, 12, 10);
+      scene.add(dir);
+      group = new THREE.Group();
+      scene.add(group);
+      renderer.domElement.addEventListener('pointerdown', (e) => { downAt = { x: e.clientX, y: e.clientY }; });
+      renderer.domElement.addEventListener('pointerup', onPointerUp);
+      window.addEventListener('resize', resize);
+      ready = true;
+      resize();
+      loop();
+    }
+
+    function resize() {
+      if (!ready) return;
+      const w = container.clientWidth || 1, h = container.clientHeight || 1;
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+    }
+
+    function dispose(obj) {
+      obj.traverse((o) => {
+        if (o.geometry) o.geometry.dispose();
+        if (o.material) {
+          if (o.material.map) o.material.map.dispose();
+          o.material.dispose();
+        }
+      });
+    }
+
+    function label(text, color) {
+      const canvas = document.createElement('canvas');
+      canvas.width = 512; canvas.height = 96;
+      const ctx = canvas.getContext('2d');
+      ctx.font = '600 34px "Source Code Pro", monospace';
+      ctx.fillStyle = color;
+      ctx.textBaseline = 'middle';
+      let value = String(text);
+      while (ctx.measureText(value).width > 480 && value.length > 4) value = value.slice(0, -2) + '\u2026';
+      ctx.fillText(value, 8, 48);
+      const sprite = new THREE.Sprite(new THREE.SpriteMaterial({
+        map: new THREE.CanvasTexture(canvas), transparent: true
+      }));
+      sprite.scale.set(5.2, 0.98, 1);
+      return sprite;
+    }
+
+    function edge(to) {
+      const geometry = new THREE.BufferGeometry().setFromPoints([origin.clone(), to.clone()]);
+      return new THREE.Line(geometry, new THREE.LineBasicMaterial({
+        color: COLORS.edge, transparent: true, opacity: 0.75
+      }));
+    }
+
+    function build(data) {
+      lastData = data;
+      if (!ready) return;
+      while (group.children.length) {
+        const child = group.children.pop();
+        group.remove(child);
+        dispose(child);
+      }
+      paperMeshes = [];
+      selected = null;
+      infoPanel.hidden = true;
+      pipelinePath = [];
+      pipelineMarker = null;
+      pipelineT = 0;
+
+      const papers = data.papers || [];
+      const brief = data.defenseBrief || {};
+
+      const center = new THREE.Mesh(
+        new THREE.SphereGeometry(1.35, 32, 24),
+        new THREE.MeshStandardMaterial({ color: COLORS.primary })
+      );
+      center.userData = { kind: 'brief' };
+      group.add(center);
+      const centerLabel = label(brief.title || 'Defense Brief', '#002046');
+      centerLabel.position.set(0, 1.95, 0);
+      group.add(centerLabel);
+
+      papers.forEach((p, i) => {
+        const radius = 4.6 + (i % 2) * 1.6;
+        const angle = i * 2.399963;
+        const y = ((p.year || 2024) - 2023) * 1.7;
+        const pos = new THREE.Vector3(Math.cos(angle) * radius, y, Math.sin(angle) * radius);
+        const size = 0.55 + Math.min(p.citationCount || 0, 200) / 400;
+        const mesh = new THREE.Mesh(
+          new THREE.SphereGeometry(size, 24, 18),
+          new THREE.MeshStandardMaterial({ color: COLORS.paper })
+        );
+        mesh.position.copy(pos);
+        mesh.userData = { kind: 'paper', paper: p };
+        group.add(mesh);
+        paperMeshes.push(mesh);
+        const textLabel = label(`${p.paperId} \u2022 ${p.title}`, '#1B365D');
+        textLabel.position.copy(pos).add(new THREE.Vector3(0, size + 0.8, 0));
+        group.add(textLabel);
+        group.add(edge(pos));
+      });
+
+      (brief.mitigations || []).forEach((m, i) => {
+        const angle = i * 2.094 + 0.4;
+        const pos = new THREE.Vector3(Math.cos(angle) * 3.4, 3.4, Math.sin(angle) * 3.4);
+        const mesh = new THREE.Mesh(
+          new THREE.OctahedronGeometry(0.7),
+          new THREE.MeshStandardMaterial({ color: COLORS.mitigation })
+        );
+        mesh.position.copy(pos);
+        group.add(mesh);
+        const textLabel = label(m, '#0B461C');
+        textLabel.position.set(pos.x, pos.y + 0.95, pos.z);
+        group.add(textLabel);
+        group.add(edge(pos));
+      });
+
+      (brief.telemetry || []).forEach((t, i) => {
+        const angle = i * 2.094 + 1.2;
+        const pos = new THREE.Vector3(Math.cos(angle) * 3.4, -3.4, Math.sin(angle) * 3.4);
+        const mesh = new THREE.Mesh(
+          new THREE.BoxGeometry(0.9, 0.9, 0.9),
+          new THREE.MeshStandardMaterial({ color: COLORS.telemetry })
+        );
+        mesh.position.copy(pos);
+        group.add(mesh);
+        const textLabel = label(t, '#5C3600');
+        textLabel.position.set(pos.x, pos.y - 0.95, pos.z);
+        group.add(textLabel);
+        group.add(edge(pos));
+      });
+    }
+
+    const ATTACK_COLOR = 0xBA1A1A;
+
+    function edgeBetween(pointA, pointB) {
+      const geometry = new THREE.BufferGeometry().setFromPoints([
+        pointA.clone(), pointB.clone()
+      ]);
+      return new THREE.Line(geometry, new THREE.LineBasicMaterial({
+        color: COLORS.edge, transparent: true, opacity: 0.9
+      }));
+    }
+
+    const ROLE_COLORS = {
+      core: 0x002046, attack: 0xBA1A1A, defense: 0x146C2E,
+      paper: 0x1B365D, telemetry: 0x8A5300
+    };
+    const ROLE_LABEL_COLORS = {
+      core: '#002046', attack: '#93000A', defense: '#0B461C',
+      paper: '#1B365D', telemetry: '#5C3600'
+    };
+    const GEOMETRY_BY_SHAPE = {
+      sphere: () => new THREE.SphereGeometry(0.8, 24, 18),
+      octahedron: () => new THREE.OctahedronGeometry(0.8),
+      box: () => new THREE.BoxGeometry(0.9, 0.9, 0.9)
+    };
+
+    function clearSceneGroup() {
+      while (group.children.length) {
+        const child = group.children.pop();
+        group.remove(child);
+        dispose(child);
+      }
+      paperMeshes = [];
+      selected = null;
+      infoPanel.hidden = true;
+      pipelinePath = [];
+      pipelineMarker = null;
+      pipelineT = 0;
+    }
+
+    function buildScene(scene) {
+      lastData = null;
+      clearSceneGroup();
+      const nodes = (scene && scene.nodes) || [];
+      const edges = (scene && scene.edges) || [];
+      const byId = {};
+      const title = label((scene && scene.title) || 'Attack & Defense Timeline', '#002046');
+      title.position.set(0, 5.2, 0);
+      group.add(title);
+      nodes.forEach((node) => {
+        const geometry = (GEOMETRY_BY_SHAPE[node.shape] || GEOMETRY_BY_SHAPE.sphere)();
+        const material = new THREE.MeshStandardMaterial({
+          color: ROLE_COLORS[node.role] || ROLE_COLORS.core
+        });
+        const mesh = new THREE.Mesh(geometry, material);
+        const pos = Array.isArray(node.position) ? node.position : [0, 0, 0];
+        mesh.position.set(pos[0] || 0, pos[1] || 0, pos[2] || 0);
+        mesh.scale.setScalar(node.scale || 1);
+        mesh.userData = { kind: 'scene', node };
+        group.add(mesh);
+        byId[node.id] = mesh;
+        if (node.clickable !== false) paperMeshes.push(mesh);
+        const textLabel = label(node.label || node.id, ROLE_LABEL_COLORS[node.role] || '#1B365D');
+        textLabel.position.set(
+          mesh.position.x,
+          mesh.position.y + 1.1 * (node.scale || 1),
+          mesh.position.z
+        );
+        group.add(textLabel);
+      });
+      edges.forEach((edge) => {
+        const source = byId[edge.source];
+        const target = byId[edge.target];
+        if (source && target) group.add(edgeBetween(source.position, target.position));
+      });
+      ((scene && scene.flow) || []).forEach((id) => {
+        const mesh = byId[id];
+        if (mesh) pipelinePath.push(mesh.position.clone());
+      });
+      if (pipelinePath.length) {
+        pipelineMarker = new THREE.Mesh(
+          new THREE.SphereGeometry(0.28, 16, 12),
+          new THREE.MeshStandardMaterial({ color: COLORS.primary })
+        );
+        group.add(pipelineMarker);
+      }
+      controls.target.set(0, 1.2, 0);
+    }
+
+    function buildPipeline(data) {
+      lastData = null; // next search rebuilds the knowledge graph over this timeline
+      while (group.children.length) {
+        const child = group.children.pop();
+        group.remove(child);
+        dispose(child);
+      }
+      paperMeshes = [];
+      selected = null;
+      infoPanel.hidden = true;
+      pipelinePath = [];
+      pipelineMarker = null;
+      pipelineT = 0;
+
+      const attacks = (data && data.attackStages) || [];
+      const defenses = (data && data.defenseStages) || [];
+      const title = label((data && data.title) || 'Attack & Defense Timeline', '#002046');
+      title.position.set(0, 5.2, 0);
+      group.add(title);
+
+      const spacing = 4.4;
+      const startX = -((Math.max(attacks.length, 1) - 1) * spacing) / 2;
+      let previous = null;
+      attacks.forEach((stage, index) => {
+        const pos = new THREE.Vector3(startX + index * spacing, 0, 0);
+        const mesh = new THREE.Mesh(
+          new THREE.SphereGeometry(0.85, 24, 18),
+          new THREE.MeshStandardMaterial({ color: ATTACK_COLOR })
+        );
+        mesh.position.copy(pos);
+        mesh.userData = { kind: 'attack', stage };
+        group.add(mesh);
+        paperMeshes.push(mesh);
+        const textLabel = label(`${index + 1}. ${stage.name}`, '#93000A');
+        textLabel.position.set(pos.x, pos.y + 1.4, pos.z);
+        group.add(textLabel);
+        if (previous) group.add(edgeBetween(previous, pos));
+        pipelinePath.push(pos.clone());
+        previous = pos;
+
+        const defense = defenses[index];
+        if (defense) {
+          const defensePos = new THREE.Vector3(pos.x, 2.9, 0);
+          const defenseMesh = new THREE.Mesh(
+            new THREE.OctahedronGeometry(0.7),
+            new THREE.MeshStandardMaterial({ color: COLORS.mitigation })
+          );
+          defenseMesh.position.copy(defensePos);
+          defenseMesh.userData = { kind: 'defense', stage: defense };
+          group.add(defenseMesh);
+          paperMeshes.push(defenseMesh);
+          const defenseLabel = label(defense.name, '#0B461C');
+          defenseLabel.position.set(defensePos.x, defensePos.y + 1.0, defensePos.z);
+          group.add(defenseLabel);
+          group.add(edgeBetween(pos, defensePos));
+        }
+      });
+
+      if (pipelinePath.length) {
+        pipelineMarker = new THREE.Mesh(
+          new THREE.SphereGeometry(0.28, 16, 12),
+          new THREE.MeshStandardMaterial({ color: COLORS.primary })
+        );
+        group.add(pipelineMarker);
+      }
+      controls.target.set(0, 1.2, 0);
+    }
+
+    function onPointerUp(event) {
+      if (!downAt) return;
+      const moved = Math.hypot(event.clientX - downAt.x, event.clientY - downAt.y);
+      downAt = null;
+      if (moved > 6) return;
+      const rect = renderer.domElement.getBoundingClientRect();
+      ndc.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+      ndc.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(ndc, camera);
+      const hits = raycaster.intersectObjects(paperMeshes, false);
+      if (selected) selected.scale.setScalar(1);
+      selected = null;
+      if (!hits.length) {
+        infoPanel.hidden = true;
+        return;
+      }
+      selected = hits[0].object;
+      selected.scale.setScalar(1.35);
+      const userData = selected.userData || {};
+      delete infoPanel.dataset.paperId;
+      if (userData.kind === 'scene' && userData.node) {
+        const node = userData.node;
+        infoTitle.textContent = node.infoTitle || node.label || node.id;
+        infoMeta.textContent = node.infoText || `Role: ${node.role}`;
+        if (node.paperId) infoPanel.dataset.paperId = node.paperId;
+      } else if (userData.kind === 'paper' && userData.paper) {
+        const paper = userData.paper;
+        infoTitle.textContent = paper.title;
+        infoMeta.textContent = `${(paper.authors || []).join(', ')} \u2022 ${paper.paperId} \u2022 ${paper.year || ''} \u2022 Citations: ${paper.citationCount ?? 0}`;
+        infoPanel.dataset.paperId = paper.paperId;
+      } else if (userData.kind === 'attack' && userData.stage) {
+        const stage = userData.stage;
+        infoTitle.textContent = `${stage.stageId}. ${stage.name} — ${stage.tactic}`;
+        infoMeta.textContent = `${stage.description} Evidence: ${(stage.citations || []).join(', ') || 'n/a'}`;
+      } else if (userData.kind === 'defense' && userData.stage) {
+        const stage = userData.stage;
+        infoTitle.textContent = `${stage.stageId}. ${stage.name}`;
+        infoMeta.textContent = `Action: ${stage.action} Detection: ${stage.detection} Evidence: ${(stage.citations || []).join(', ') || 'n/a'}`;
+      } else {
+        infoPanel.hidden = true;
+        return;
+      }
+      infoPanel.hidden = false;
+    }
+
+    document.getElementById('scene-3d-bibtex').addEventListener('click', () => {
+      const id = infoPanel.dataset.paperId;
+      if (id) window.exportPaperCitation(id, 'bibtex');
+    });
+    document.getElementById('scene-3d-apa').addEventListener('click', () => {
+      const id = infoPanel.dataset.paperId;
+      if (id) window.exportPaperCitation(id, 'apa');
+    });
+
+    function loop() {
+      requestAnimationFrame(loop);
+      if (pipelineMarker && pipelinePath.length > 1) {
+        pipelineT = (pipelineT + 0.0045) % 1;
+        const t = pipelineT * (pipelinePath.length - 1);
+        const index = Math.min(Math.floor(t), pipelinePath.length - 2);
+        pipelineMarker.position.lerpVectors(
+          pipelinePath[index], pipelinePath[index + 1], t - index
+        );
+      }
+      group.rotation.y += 0.0012;
+      controls.update();
+      renderer.render(scene, camera);
+    }
+
+    window.P2D3D = {
+      update: (data) => { lastData = data; if (!container.hidden) build(data); },
+      activate: () => { if (!ready) init(); resize(); if (lastData) build(lastData); },
+      showPipeline: (data) => {
+        if (!ready) init();
+        resize();
+        if (data && data.scene) buildScene(data.scene);
+        else buildPipeline(data);
+      }
+    };
+  </script>
+
+
+</body></html>

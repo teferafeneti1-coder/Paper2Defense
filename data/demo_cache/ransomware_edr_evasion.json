@@ -1,0 +1,821 @@
+{
+  "topic_id": "ransomware_edr_evasion",
+  "query": "ransomware EDR evasion detection endpoint defense",
+  "fetched_at": "2026-12-18T16:45:58Z",
+  "source": "scholarxiv-live",
+  "data": [
+    {
+      "_id": "6a07b9486a7ae101b813ac24",
+      "id": "https://arxiv.org/abs/2305.18852v1",
+      "extractedID": "2305.18852v1",
+      "updated": "2023-05-30T08:47:53Z",
+      "published": "2023-05-30T08:47:53Z",
+      "title": "Majority Voting Approach to Ransomware Detection",
+      "summary": "Crypto-ransomware remains a significant threat to governments and companies alike, with high-profile cyber security incidents regularly making headlines. Many different detection systems have been proposed as solutions to the ever-changing dynamic landscape of ransomware detection. In the majority of cases, these described systems propose a method based on the result of a single test performed on either the executable code, the process under investigation, its behaviour, or its output. In a small subset of ransomware detection systems, the concept of a scorecard is employed where multiple tests are performed on various aspects of a process under investigation and their results are then analysed using machine learning. The purpose of this paper is to propose a new majority voting approach to ransomware detection by developing a method that uses a cumulative score derived from discrete tests based on calculations using algorithmic rather than heuristic techniques. The paper describes 23 candidate tests, as well as 9 Windows API tests which are validated to determine both their accuracy and viability for use within a ransomware detection system. Using a cumulative score calculation approach to ransomware detection has several benefits, such as the immunity to the occasional inaccuracy of individual tests when making its final classification. The system can also leverage multiple tests that can be both comprehensive and complimentary in an attempt to achieve a broader, deeper, and more robust analysis of the program under investigation. Additionally, the use of multiple collaborative tests also significantly hinders ransomware from masking or modifying its behaviour in an attempt to bypass detection.",
+      "authors": [
+        "Simon R Davies",
+        "Richard Macfarlane",
+        "William J Buchanan"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR"
+      ],
+      "comment": "17 pages",
+      "pdfLink": "https://arxiv.org/pdf/2305.18852v1",
+      "absLink": "https://arxiv.org/abs/2305.18852v1",
+      "baseArxivID": "2305.18852",
+      "latestVersion": "v1",
+      "submitter": "Simon Davies",
+      "authorsRaw": "Simon R Davies, Richard Macfarlane, William J Buchanan",
+      "authorsParsed": [
+        [
+          "Davies",
+          "Simon R",
+          ""
+        ],
+        [
+          "Macfarlane",
+          "Richard",
+          ""
+        ],
+        [
+          "Buchanan",
+          "William J",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2023-05-30T08:47:53Z"
+        }
+      ],
+      "updateDate": "2023-05-31T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2305.18852v1",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2305.18852v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a07ae2d6a7ae101b811d215",
+      "id": "https://arxiv.org/abs/2312.07641v1",
+      "extractedID": "2312.07641v1",
+      "updated": "2023-12-12T14:43:12Z",
+      "published": "2023-12-12T14:43:12Z",
+      "title": "Understanding Crypto-Ransomware",
+      "summary": "Crypto-Ransomware has been increasing in sophistication since it first appeared in September 2013, leveraging new attack vectors, incorporating advanced encryption algorithms, and expanding the number of file types it targets. In this report, we dissect nearly 30 samples of ransomware variants that have been encountered since September 2013, revealing a trend of increasing sophistication.",
+      "authors": [
+        "Vadim Kotov",
+        "Mantej Rajpal"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2312.07641v1",
+      "absLink": "https://arxiv.org/abs/2312.07641v1",
+      "baseArxivID": "2312.07641",
+      "latestVersion": "v1",
+      "submitter": "Mantej Rajpal",
+      "authorsRaw": "Vadim Kotov, Mantej Rajpal",
+      "authorsParsed": [
+        [
+          "Kotov",
+          "Vadim",
+          ""
+        ],
+        [
+          "Rajpal",
+          "Mantej",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2023-12-12T14:43:12Z"
+        }
+      ],
+      "updateDate": "2023-12-14T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2312.07641v1",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2312.07641v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a09255eb938eb18258376f7",
+      "id": "https://arxiv.org/abs/1809.10119v1",
+      "extractedID": "1809.10119v1",
+      "updated": "2018-09-26T17:04:30Z",
+      "published": "2018-09-26T17:04:30Z",
+      "title": "Crippling Crypto-Ransomware",
+      "summary": "This research seeks to expose a major weakness in Crypto-ransomware by modeling it as four integral sub-systems consisting of: An Agent, a Command and Control Service (CNC), an anonymous payment channel (APC) and an obfuscated command channel (OCC). We will show that most modern counter-measures focus on either the Agent or the CNC subsystems and usually in a reactive way exposing the target to undue risk. However, by disrupting this fourth component - the Obfuscated Command Channel - we can proactively and safely defeat a wide variety of crypto-ransomware.",
+      "authors": [
+        "Jonathan Graham"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/1809.10119v1",
+      "absLink": "https://arxiv.org/abs/1809.10119v1",
+      "baseArxivID": "1809.10119",
+      "latestVersion": "v1",
+      "submitter": "Jonathan Graham",
+      "authorsRaw": "Jonathan Graham",
+      "authorsParsed": [
+        [
+          "Graham",
+          "Jonathan",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2018-09-26T17:04:30Z"
+        }
+      ],
+      "updateDate": "2018-09-27T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:1809.10119v1",
+      "year": 2018,
+      "url": "https://arxiv.org/abs/1809.10119v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a078efa6a7ae101b80b3472",
+      "id": "https://arxiv.org/abs/2508.01887v1",
+      "extractedID": "2508.01887v1",
+      "updated": "2025-08-03T18:43:41Z",
+      "published": "2025-08-03T18:43:41Z",
+      "title": "Complete Evasion, Zero Modification: PDF Attacks on AI Text Detection",
+      "summary": "AI-generated text detectors have become essential tools for maintaining content authenticity, yet their robustness against evasion attacks remains questionable. We present PDFuzz, a novel attack that exploits the discrepancy between visual text layout and extraction order in PDF documents. Our method preserves exact textual content while manipulating character positioning to scramble extraction sequences. We evaluate this approach against the ArguGPT detector using a dataset of human and AI-generated text. Our results demonstrate complete evasion: detector performance drops from (93.6 $\\pm$ 1.4) % accuracy and 0.938 $\\pm$ 0.014 F1 score to random-level performance ((50.4 $\\pm$ 3.2) % accuracy, 0.0 F1 score) while maintaining perfect visual fidelity. Our work reveals a vulnerability in current detection systems that is inherent to PDF document structures and underscores the need for implementing sturdy safeguards against such attacks. We make our code publicly available at https://github.com/ACMCMC/PDFuzz.",
+      "authors": [
+        "Aldan Creo"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "comment": "Code: https://github.com/ACMCMC/PDFuzz",
+      "pdfLink": "https://arxiv.org/pdf/2508.01887v1",
+      "absLink": "https://arxiv.org/abs/2508.01887v1",
+      "baseArxivID": "2508.01887",
+      "latestVersion": "v1",
+      "submitter": "Aldan Creo",
+      "authorsRaw": "Aldan Creo",
+      "authorsParsed": [
+        [
+          "Creo",
+          "Aldan",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-08-03T18:43:41Z"
+        }
+      ],
+      "updateDate": "2025-08-05T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2508.01887v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2508.01887v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a091f30b938eb182580a360",
+      "id": "https://arxiv.org/abs/1912.07714v1",
+      "extractedID": "1912.07714v1",
+      "updated": "2019-12-16T21:39:16Z",
+      "published": "2019-12-16T21:39:16Z",
+      "title": "Industrial robot ransomware: Akerbeltz",
+      "summary": "Cybersecurity lessons have not been learnt from the dawn of other technological industries. In robotics, the existing insecurity landscape needs to be addressed immediately. Several manufacturers profiting from the lack of general awareness are systematically ignoring their responsibilities by claiming their insecure (open) systems facilitate system integration, disregarding the safety, privacy and ethical consequences that their (lack of) actions have. In an attempt to raise awareness and illustrate the \"insecurity by design in robotics\" we have created Akerbeltz, the first known instance of industrial robot ransomware. Our malware is demonstrated using a leading brand for industrial collaborative robots, Universal Robots. We describe the rationale behind our target and discuss the general flow of the attack including the initial cyber-intrusion, lateral movement and later control phase. We urge security researchers to adopt some sort of disclosure policy that forces manufacturers to react promptly. We advocate against security by obscurity and encourage the release of similar actions once vulnerability reports fall into a dead-end. Actions are now to be taken to abide a future free of zero-days for robotics.",
+      "authors": [
+        "V\u00edctor Mayoral-Vilches",
+        "Lander Usategui San Juan",
+        "Unai Ayucar Carbajo",
+        "Rub\u00e9n Campo",
+        "Xabier S\u00e1ez de C\u00e1mara",
+        "Oxel Urzelai",
+        "Nuria Garc\u00eda",
+        "Endika Gil-Uriarte"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/1912.07714v1",
+      "absLink": "https://arxiv.org/abs/1912.07714v1",
+      "baseArxivID": "1912.07714",
+      "latestVersion": "v1",
+      "submitter": "V\\'ictor Mayoral Vilches",
+      "authorsRaw": "V\\'ictor Mayoral-Vilches, Lander Usategui San Juan, Unai Ayucar Carbajo, Rub\\'en Campo, Xabier S\\'aez de C\\'amara, Oxel Urzelai, Nuria Garc\\'ia and Endika Gil-Uriarte",
+      "authorsParsed": [
+        [
+          "Mayoral-Vilches",
+          "V\u00edctor",
+          ""
+        ],
+        [
+          "Juan",
+          "Lander Usategui San",
+          ""
+        ],
+        [
+          "Carbajo",
+          "Unai Ayucar",
+          ""
+        ],
+        [
+          "Campo",
+          "Rub\u00e9n",
+          ""
+        ],
+        [
+          "de C\u00e1mara",
+          "Xabier S\u00e1ez",
+          ""
+        ],
+        [
+          "Urzelai",
+          "Oxel",
+          ""
+        ],
+        [
+          "Garc\u00eda",
+          "Nuria",
+          ""
+        ],
+        [
+          "Gil-Uriarte",
+          "Endika",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2019-12-16T21:39:16Z"
+        }
+      ],
+      "updateDate": "2019-12-18T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:1912.07714v1",
+      "year": 2019,
+      "url": "https://arxiv.org/abs/1912.07714v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a0790286a7ae101b80b78d1",
+      "id": "https://arxiv.org/abs/2504.11168v3",
+      "extractedID": "2504.11168v3",
+      "updated": "2025-07-14T15:27:11Z",
+      "published": "2025-04-15T13:16:02Z",
+      "title": "Bypassing LLM Guardrails: An Empirical Analysis of Evasion Attacks against Prompt Injection and Jailbreak Detection Systems",
+      "summary": "Large Language Models (LLMs) guardrail systems are designed to protect against prompt injection and jailbreak attacks. However, they remain vulnerable to evasion techniques. We demonstrate two approaches for bypassing LLM prompt injection and jailbreak detection systems via traditional character injection methods and algorithmic Adversarial Machine Learning (AML) evasion techniques. Through testing against six prominent protection systems, including Microsoft's Azure Prompt Shield and Meta's Prompt Guard, we show that both methods can be used to evade detection while maintaining adversarial utility achieving in some instances up to 100% evasion success. Furthermore, we demonstrate that adversaries can enhance Attack Success Rates (ASR) against black-box targets by leveraging word importance ranking computed by offline white-box models. Our findings reveal vulnerabilities within current LLM protection mechanisms and highlight the need for more robust guardrail systems.",
+      "authors": [
+        "William Hackett",
+        "Lewis Birch",
+        "Stefan Trawicki",
+        "Neeraj Suri",
+        "Peter Garraghan"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": "14 pages, 5 figures, 11 tables. To be published in LLMSec 2025",
+      "pdfLink": "https://arxiv.org/pdf/2504.11168v3",
+      "absLink": "https://arxiv.org/abs/2504.11168v3",
+      "baseArxivID": "2504.11168",
+      "latestVersion": "v3",
+      "submitter": "William Hackett",
+      "authorsRaw": "William Hackett, Lewis Birch, Stefan Trawicki, Neeraj Suri, Peter Garraghan",
+      "authorsParsed": [
+        [
+          "Hackett",
+          "William",
+          ""
+        ],
+        [
+          "Birch",
+          "Lewis",
+          ""
+        ],
+        [
+          "Trawicki",
+          "Stefan",
+          ""
+        ],
+        [
+          "Suri",
+          "Neeraj",
+          ""
+        ],
+        [
+          "Garraghan",
+          "Peter",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-04-15T13:16:02Z"
+        },
+        {
+          "version": "v2",
+          "created": "2025-04-16T15:33:06Z"
+        },
+        {
+          "version": "v3",
+          "created": "2025-07-14T15:27:11Z"
+        }
+      ],
+      "updateDate": "2025-07-15T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2504.11168v3",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2504.11168v3",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a09196fb938eb18257c8611",
+      "id": "https://arxiv.org/abs/2106.15820v1",
+      "extractedID": "2106.15820v1",
+      "updated": "2021-06-30T05:47:12Z",
+      "published": "2021-06-30T05:47:12Z",
+      "title": "Explanation-Guided Diagnosis of Machine Learning Evasion Attacks",
+      "summary": "Machine Learning (ML) models are susceptible to evasion attacks. Evasion accuracy is typically assessed using aggregate evasion rate, and it is an open question whether aggregate evasion rate enables feature-level diagnosis on the effect of adversarial perturbations on evasive predictions. In this paper, we introduce a novel framework that harnesses explainable ML methods to guide high-fidelity assessment of ML evasion attacks. Our framework enables explanation-guided correlation analysis between pre-evasion perturbations and post-evasion explanations. Towards systematic assessment of ML evasion attacks, we propose and evaluate a novel suite of model-agnostic metrics for sample-level and dataset-level correlation analysis. Using malware and image classifiers, we conduct comprehensive evaluations across diverse model architectures and complementary feature representations. Our explanation-guided correlation analysis reveals correlation gaps between adversarial samples and the corresponding perturbations performed on them. Using a case study on explanation-guided evasion, we show the broader usage of our methodology for assessing robustness of ML models.",
+      "authors": [
+        "Abderrahmen Amich",
+        "Birhanu Eshete"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "comment": "To appear in the proceedings of the 17th EAI International Conference on Security and Privacy in Communication Networks (SecureComm 2021)",
+      "pdfLink": "https://arxiv.org/pdf/2106.15820v1",
+      "absLink": "https://arxiv.org/abs/2106.15820v1",
+      "baseArxivID": "2106.15820",
+      "latestVersion": "v1",
+      "submitter": "Birhanu Eshete",
+      "authorsRaw": "Abderrahmen Amich, Birhanu Eshete",
+      "authorsParsed": [
+        [
+          "Amich",
+          "Abderrahmen",
+          ""
+        ],
+        [
+          "Eshete",
+          "Birhanu",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2021-06-30T05:47:12Z"
+        }
+      ],
+      "updateDate": "2021-07-01T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2106.15820v1",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2106.15820v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a078ede6a7ae101b80b3355",
+      "id": "https://arxiv.org/abs/2508.01422v1",
+      "extractedID": "2508.01422v1",
+      "updated": "2025-08-02T16:03:35Z",
+      "published": "2025-08-02T16:03:35Z",
+      "title": "AI-Driven Cybersecurity Threat Detection: Building Resilient Defense Systems Using Predictive Analytics",
+      "summary": "This study examines how Artificial Intelligence can aid in identifying and mitigating cyber threats in the U.S. across four key areas: intrusion detection, malware classification, phishing detection, and insider threat analysis. Each of these problems has its quirks, meaning there needs to be different approaches to each, so we matched the models to the shape of the problem. For intrusion detection, catching things like unauthorized access, we tested unsupervised anomaly detection methods. Isolation forests and deep autoencoders both gave us useful signals by picking up odd patterns in network traffic. When it came to malware detection, we leaned on ensemble models like Random Forest and XGBoost, trained on features pulled from files and traffic logs. Phishing was more straightforward. We fed standard classifiers (logistic regression, Random Forest, XGBoost) a mix of email and web-based features. These models handled the task surprisingly well. Phishing turned out to be the easiest problem to crack, at least with the data we had. There was a different story. We utilized an LSTM autoencoder to identify behavioral anomalies in user activity logs. It caught every suspicious behavior but flagged a lot of harmless ones too. That kind of model makes sense when the cost of missing a threat is high and you are willing to sift through some noise. What we saw across the board is that performance was not about stacking the most complex model. What mattered was how well the models structure matched the way the data behaved. When signals were strong and obvious, simple models worked fine. But for messier, more subtle threats, we needed something more adaptive, sequence models and anomaly detectors, though they brought their trade offs. The takeaway here is clear in cybersecurity, context drives the solution.",
+      "authors": [
+        "Biswajit Chandra Das",
+        "M Saif Sartaz",
+        "Syed Ali Reza",
+        "Arat Hossain",
+        "Md Nasiruddin",
+        "Kanchon Kumar Bishnu",
+        "Kazi Sharmin Sultana",
+        "Sadia Sharmeen Shatyi",
+        "MD Azam Khan",
+        "Joynal Abed"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2508.01422v1",
+      "absLink": "https://arxiv.org/abs/2508.01422v1",
+      "baseArxivID": "2508.01422",
+      "latestVersion": "v1",
+      "submitter": "Syed Ali Reza",
+      "authorsRaw": "Biswajit Chandra Das, M Saif Sartaz, Syed Ali Reza, Arat Hossain, Md Nasiruddin, Kanchon Kumar Bishnu, Kazi Sharmin Sultana, Sadia Sharmeen Shatyi, MD Azam Khan and Joynal Abed",
+      "authorsParsed": [
+        [
+          "Das",
+          "Biswajit Chandra",
+          ""
+        ],
+        [
+          "Sartaz",
+          "M Saif",
+          ""
+        ],
+        [
+          "Reza",
+          "Syed Ali",
+          ""
+        ],
+        [
+          "Hossain",
+          "Arat",
+          ""
+        ],
+        [
+          "Nasiruddin",
+          "Md",
+          ""
+        ],
+        [
+          "Bishnu",
+          "Kanchon Kumar",
+          ""
+        ],
+        [
+          "Sultana",
+          "Kazi Sharmin",
+          ""
+        ],
+        [
+          "Shatyi",
+          "Sadia Sharmeen",
+          ""
+        ],
+        [
+          "Khan",
+          "MD Azam",
+          ""
+        ],
+        [
+          "Abed",
+          "Joynal",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-08-02T16:03:35Z"
+        }
+      ],
+      "updateDate": "2025-08-05T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2508.01422v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2508.01422v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a06a5bb23e6a6fcc35eee62",
+      "id": "https://arxiv.org/abs/2604.06436v3",
+      "extractedID": "2604.06436v3",
+      "updated": "2026-04-11T02:30:02Z",
+      "published": "2026-04-07T20:20:18Z",
+      "title": "The Defense Trilemma: Why Prompt Injection Defense Wrappers Fail?",
+      "summary": "We prove that no continuous, utility-preserving wrapper defense-a function $D: X\\to X$ that preprocesses inputs before the model sees them-can make all outputs strictly safe for a language model with connected prompt space, and we characterize exactly where every such defense must fail. We establish three results under successively stronger hypotheses: boundary fixation-the defense must leave some threshold-level inputs unchanged; an $\\epsilon$-robust constraint-under Lipschitz regularity, a positive-measure band around fixed boundary points remains near-threshold; and a persistent unsafe region under a transversality condition, a positive-measure subset of inputs remains strictly unsafe. These constitute a defense trilemma: continuity, utility preservation, and completeness cannot coexist. We prove parallel discrete results requiring no topology, and extend to multi-turn interactions, stochastic defenses, and capacity-parity settings. The results do not preclude training-time alignment, architectural changes, or defenses that sacrifice utility. The full theory is mechanically verified in Lean 4 and validated empirically on three LLMs.",
+      "authors": [
+        "Manish Bhatt",
+        "Sarthak Munshi",
+        "Vineeth Sai Narajala",
+        "Idan Habler",
+        "Ammar Al-Kahfah",
+        "Ken Huang",
+        "Joel Webb",
+        "Blake Gatto",
+        "Md Tamjidul Hoque"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2604.06436v3",
+      "absLink": "https://arxiv.org/abs/2604.06436v3",
+      "baseArxivID": "2604.06436",
+      "latestVersion": "v3",
+      "submitter": "Sarthak Munshi",
+      "authorsRaw": "Manish Bhatt, Sarthak Munshi, Vineeth Sai Narajala, Idan Habler, Ammar Al-Kahfah, Ken Huang, Joel Webb, Blake Gatto, Md Tamjidul Hoque",
+      "authorsParsed": [
+        [
+          "Bhatt",
+          "Manish",
+          ""
+        ],
+        [
+          "Munshi",
+          "Sarthak",
+          ""
+        ],
+        [
+          "Narajala",
+          "Vineeth Sai",
+          ""
+        ],
+        [
+          "Habler",
+          "Idan",
+          ""
+        ],
+        [
+          "Al-Kahfah",
+          "Ammar",
+          ""
+        ],
+        [
+          "Huang",
+          "Ken",
+          ""
+        ],
+        [
+          "Webb",
+          "Joel",
+          ""
+        ],
+        [
+          "Gatto",
+          "Blake",
+          ""
+        ],
+        [
+          "Hoque",
+          "Md Tamjidul",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2026-04-07T20:20:18Z"
+        },
+        {
+          "version": "v2",
+          "created": "2026-04-09T04:46:14Z"
+        },
+        {
+          "version": "v3",
+          "created": "2026-04-11T02:30:02Z"
+        }
+      ],
+      "updateDate": "2026-04-14T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2604.06436v3",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2604.06436v3",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a0791746a7ae101b80bb07b",
+      "id": "https://arxiv.org/abs/2110.07559v16",
+      "extractedID": "2110.07559v16",
+      "updated": "2025-06-25T21:30:47Z",
+      "published": "2021-10-14T17:50:53Z",
+      "title": "PI -- Multimodal Planetary Defense",
+      "summary": "We present a practical and effective method of planetary defense that allows for extremely short mitigation time scales if required as well as long time scale mitigation. This one system allows for virtually any required defense mode. In general, it uses much less launch mass with vastly shorter required response time than classical deflection techniques The method uses an array of small hypervelocity kinetic penetrators that pulverize and disassemble an asteroid or small comet. This approach works in both long warning time, as well as in short warning scenarios with intercepts of minutes to days before impact. In longer time intercept scenarios, the disassembled asteroid fragments largely miss the Earth. In short intercept scenarios, the asteroid fragments of maximum $\\sim$10-meter diameter allow the Earth's atmosphere to act as a \"beam dump\" with fragment burn up and/or air burst, with the primary channel of energy going into spatially and temporally de-correlated shock waves. The effectiveness of the approach depends on the intercept time and size of the asteroid but allows for effective defense against asteroids in the 20-1000m diameter class and could virtually eliminate the threat. A 20m diameter asteroid ($\\sim$0.5Mt, similar to Chelyabinsk) can be mitigated with a 100s prior to impact intercept with a 10m/s disruption. With ~1m/s internal disruption, a 5 hour prior to impact intercept of a 50m diameter asteroid ($\\sim$10Mt yield, similar to Tunguska), a 1 day prior to impact intercept of 100m diameter asteroid ($\\sim$100Mt yield), a 20 day prior to impact intercept of Apophis ($\\sim$370m diameter, $\\sim$4Gt yield). The use of active (explosive) penetrators including nuclear allows the same system to mitigate extremely large threats. A \"single launcher\" solution to planetary defense using existing launch vehicles that achieve positive C3 becomes a viable option.",
+      "authors": [
+        "Philip Lubin"
+      ],
+      "doi": "10.1016/j.asr.2022.10.018",
+      "journalRef": "",
+      "primaryCategory": "astro-ph.EP",
+      "category": [
+        "astro-ph.EP",
+        "physics.soc-ph",
+        "physics.space-ph"
+      ],
+      "comment": "194 pages, 148 figures. Published in Advances in Space Research (ASR) 10-22; https://www.sciencedirect.com/science/article/pii/S0273117722009395",
+      "pdfLink": "https://arxiv.org/pdf/2110.07559v16",
+      "absLink": "https://arxiv.org/abs/2110.07559v16",
+      "baseArxivID": "2110.07559",
+      "latestVersion": "v16",
+      "submitter": "Philip Lubin Prof",
+      "authorsRaw": "Philip Lubin",
+      "authorsParsed": [
+        [
+          "Lubin",
+          "Philip",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2021-10-14T17:50:53Z"
+        },
+        {
+          "version": "v2",
+          "created": "2021-12-05T05:29:00Z"
+        },
+        {
+          "version": "v3",
+          "created": "2022-01-21T22:46:37Z"
+        },
+        {
+          "version": "v4",
+          "created": "2022-08-01T06:43:12Z"
+        },
+        {
+          "version": "v5",
+          "created": "2022-08-03T20:21:32Z"
+        },
+        {
+          "version": "v6",
+          "created": "2022-09-18T07:35:41Z"
+        },
+        {
+          "version": "v7",
+          "created": "2022-10-03T17:20:59Z"
+        },
+        {
+          "version": "v8",
+          "created": "2022-10-31T16:26:45Z"
+        },
+        {
+          "version": "v9",
+          "created": "2022-11-10T05:05:09Z"
+        },
+        {
+          "version": "v10",
+          "created": "2022-12-09T19:39:05Z"
+        },
+        {
+          "version": "v11",
+          "created": "2023-02-20T22:13:52Z"
+        },
+        {
+          "version": "v12",
+          "created": "2023-06-19T08:56:23Z"
+        },
+        {
+          "version": "v13",
+          "created": "2023-08-06T21:47:16Z"
+        },
+        {
+          "version": "v14",
+          "created": "2023-09-14T04:27:06Z"
+        },
+        {
+          "version": "v15",
+          "created": "2024-10-02T01:21:21Z"
+        },
+        {
+          "version": "v16",
+          "created": "2025-06-25T21:30:47Z"
+        }
+      ],
+      "updateDate": "2025-06-27T00:00:00Z",
+      "metadataSource": "local-parquet",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2110.07559v16",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2110.07559v16",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 10,
+    "hasMore": false,
+    "nextPage": null
+  }
+}

@@ -1,0 +1,516 @@
+{
+  "topic_id": "prompt_injection_llm",
+  "query": "prompt injection LLM agent defense",
+  "fetched_at": "2026-12-18T16:45:55Z",
+  "source": "scholarxiv-live",
+  "data": [
+    {
+      "_id": "6a06b86e23e6a6fcc3611d04",
+      "id": "https://arxiv.org/abs/2509.14285v4",
+      "extractedID": "2509.14285v4",
+      "updated": "2025-12-17T16:48:31Z",
+      "published": "2025-09-16T19:11:28Z",
+      "title": "A Multi-Agent LLM Defense Pipeline Against Prompt Injection Attacks",
+      "summary": "Prompt injection attacks represent a major vulnerability in Large Language Model (LLM) deployments, where malicious instructions embedded in user inputs can override system prompts and induce unintended behaviors. This paper presents a novel multi-agent defense framework that employs specialized LLM agents in coordinated pipelines to detect and neutralize prompt injection attacks in real-time. We evaluate our approach using two distinct architectures: a sequential chain-of-agents pipeline and a hierarchical coordinator-based system. Our comprehensive evaluation on 55 unique prompt injection attacks, grouped into 8 categories and totaling 400 attack instances across two LLM platforms (ChatGLM and Llama2), demonstrates significant security improvements. Without defense mechanisms, baseline Attack Success Rates (ASR) reached 30% for ChatGLM and 20% for Llama2. Our multi-agent pipeline achieved 100% mitigation, reducing ASR to 0% across all tested scenarios. The framework demonstrates robustness across multiple attack categories including direct overrides, code execution attempts, data exfiltration, and obfuscation techniques, while maintaining system functionality for legitimate queries.",
+      "authors": [
+        "S M Asif Hossain",
+        "Ruksat Khan Shayoni",
+        "Mohd Ruhul Ameen",
+        "Akif Islam",
+        "M. F. Mridha",
+        "Jungpil Shin"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "comment": "Accepted at the 11th IEEE WIECON-ECE 2025",
+      "pdfLink": "https://arxiv.org/pdf/2509.14285v4",
+      "absLink": "https://arxiv.org/abs/2509.14285v4",
+      "baseArxivID": "2509.14285",
+      "latestVersion": "v4",
+      "submitter": "S M Asif Hossain",
+      "authorsRaw": "S M Asif Hossain, Ruksat Khan Shayoni, Mohd Ruhul Ameen, Akif Islam, M. F. Mridha, Jungpil Shin",
+      "authorsParsed": [
+        [
+          "Hossain",
+          "S M Asif",
+          ""
+        ],
+        [
+          "Shayoni",
+          "Ruksat Khan",
+          ""
+        ],
+        [
+          "Ameen",
+          "Mohd Ruhul",
+          ""
+        ],
+        [
+          "Islam",
+          "Akif",
+          ""
+        ],
+        [
+          "Mridha",
+          "M. F.",
+          ""
+        ],
+        [
+          "Shin",
+          "Jungpil",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-09-16T19:11:28Z"
+        },
+        {
+          "version": "v2",
+          "created": "2025-10-01T16:39:48Z"
+        },
+        {
+          "version": "v3",
+          "created": "2025-12-13T21:17:14Z"
+        },
+        {
+          "version": "v4",
+          "created": "2025-12-17T16:48:31Z"
+        }
+      ],
+      "updateDate": "2025-12-17T16:48:31Z",
+      "metadataSource": "arxiv-api",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2509.14285v4",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2509.14285v4",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2406.13352v3",
+      "extractedID": "2406.13352v3",
+      "updated": "2024-11-24T22:04:23Z",
+      "published": "2024-06-19T08:55:56Z",
+      "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+      "summary": "AI agents aim to solve complex tasks by combining text-based reasoning with external tool calls. Unfortunately, AI agents are vulnerable to prompt injection attacks where data returned by external tools hijacks the agent to execute malicious tasks. To measure the adversarial robustness of AI agents, we introduce AgentDojo, an evaluation framework for agents that execute tools over untrusted data. To capture the evolving nature of attacks and defenses, AgentDojo is not a static test suite, but rather an extensible environment for designing and evaluating new agent tasks, defenses, and adaptive attacks. We populate the environment with 97 realistic tasks (e.g., managing an email client, navigating an e-banking website, or making travel bookings), 629 security test cases, and various attack and defense paradigms from the literature. We find that AgentDojo poses a challenge for both attacks and defenses: state-of-the-art LLMs fail at many tasks (even in the absence of attacks), and existing prompt injection attacks break some security properties but not all. We hope that AgentDojo can foster research on new design principles for AI agents that solve common tasks in a reliable and robust manner.. We release the code for AgentDojo at https://github.com/ethz-spylab/agentdojo.",
+      "authors": [
+        "Edoardo Debenedetti",
+        "Jie Zhang",
+        "Mislav Balunovi\u0107",
+        "Luca Beurer-Kellner",
+        "Marc Fischer",
+        "Florian Tram\u00e8r"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "comment": "Updated version after fixing a bug in the Llama implementation and updating the travel suite",
+      "pdfLink": "https://arxiv.org/pdf/2406.13352v3",
+      "absLink": "https://arxiv.org/abs/2406.13352v3",
+      "baseArxivID": "2406.13352",
+      "latestVersion": "v3",
+      "authorsRaw": "Edoardo Debenedetti, Jie Zhang, Mislav Balunovi\u0107, Luca Beurer-Kellner, Marc Fischer, Florian Tram\u00e8r",
+      "updateDate": "2024-11-24T22:04:23Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2406.13352v3",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2406.13352v3",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2606.15057v3",
+      "extractedID": "2606.15057v3",
+      "updated": "2026-09-28T04:15:17Z",
+      "published": "2026-06-13T02:09:08Z",
+      "title": "AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents",
+      "summary": "Indirect prompt injection (IPI) is a major security threat to LLM-powered agents. Thus, a growing body of work has proposed a variety of defensive approaches against IPI which can be grouped into three broad categories: prompt-level, filter-based, and system-level designs. However, commonly used benchmarks for evaluating defense, such as AgentDojo, are \\emph{inherently static}, generating a fixed distribution of IPI attacks. Consequently, a defense can score well on them without being robust to adaptive threats. We introduce \\textbf{AutoDojo}, a generative benchmark built on AgentDojo and AgentDyn that generates IPI \\emph{adaptively} for a given agent and defense. It supports six task suites across the two benchmarks, covering banking, communication, travel, shopping, coding, and everyday-assistant domains. AutoDojo optimizes injections under a strict black-box setting, observing only whether a candidate injection succeeds, and can readily integrate, and often improve on, any existing black-box attack. Across ten defenses and five target models, AutoDojo demonstrates that standard static benchmarks often significantly overestimate defense efficacy. Moreover, we show that most existing defenses either sacrifice considerable utility or are insecure. Finally, we demonstrate that attack success interacts with task specification, with under-specified tasks particularly vulnerable. AutoDojo is available at https://github.com/xhOwenMa/AutoDojo",
+      "authors": [
+        "Xinhang Ma",
+        "Taoran Li",
+        "Chaowei Xiao",
+        "Zhiyuan Yu",
+        "Ning Zhang",
+        "Yevgeniy Vorobeychik"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2606.15057v3",
+      "absLink": "https://arxiv.org/abs/2606.15057v3",
+      "baseArxivID": "2606.15057",
+      "latestVersion": "v3",
+      "authorsRaw": "Xinhang Ma, Taoran Li, Chaowei Xiao, Zhiyuan Yu, Ning Zhang, Yevgeniy Vorobeychik",
+      "updateDate": "2026-09-28T04:15:17Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2606.15057v3",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.15057v3",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2611.36530v1",
+      "extractedID": "2611.36530v1",
+      "updated": "2026-11-26T18:34:15Z",
+      "published": "2026-11-26T18:34:15Z",
+      "title": "Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection",
+      "summary": "Large language model (LLM) agents are increasingly deployed to orchestrate complex workflows, autonomously invoking tools that interact with filesystems, network services, and execution environments. This autonomy exposes agents to indirect prompt injection (IPI): adversaries embed malicious instructions in retrieved content, requiring no access to the user or the model. Existing defenses operate at the model or application layer, above the execution boundary where injected instructions are actually carried out, leaving no enforcement point between the compromised agent and the host. We present Argus, a runtime defense for LLM agents that operates at the kernel layer using eBPF, and attaches to an existing agent process at deployment time without source code changes. Argus anchors enforcement to the session intent captured and correlates it against syscall-level behavior via a data-provenance correlation engine. Prior enforcement approaches terminate the agent session on detection and discard the user's task entirely. Argus instead introduces a contain-and-continue mechanism that isolates and terminates only the offending subprocess, then returns structured feedback that lets the agent autonomously replan and safely complete the intended task, escalating to full session termination only if a bounded per-session retry budget is exhausted. We introduce ORBIT, a benchmark that evaluates OS-level defenses with live agents, real shell execution, and kernel-level syscall ground truth, spanning nine attack suites over 126 attack and 43 benign runs. Our evaluations across frontier models show that Argus consistently reduces attack success rate with a mean blocking DSR of 74.1% while preserving agent utility on benign tasks, establishing kernel-layer enforcement as a practical and model-agnostic defense primitive for deployed agents. (Abridged)",
+      "authors": [
+        "Aravinda Kashyap",
+        "Basavesh Ammanaghatta Shivakumar",
+        "Danfeng Yao",
+        "Peng Gao"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR"
+      ],
+      "comment": "18 pages, 6 figures, 7 tables",
+      "pdfLink": "https://arxiv.org/pdf/2611.36530v1",
+      "absLink": "https://arxiv.org/abs/2611.36530v1",
+      "baseArxivID": "2611.36530",
+      "latestVersion": "v1",
+      "authorsRaw": "Aravinda Kashyap, Basavesh Ammanaghatta Shivakumar, Danfeng Yao, Peng Gao",
+      "updateDate": "2026-11-26T18:34:15Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2611.36530v1",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.36530v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2611.07640v1",
+      "extractedID": "2611.07640v1",
+      "updated": "2026-11-05T08:25:27Z",
+      "published": "2026-11-05T08:25:27Z",
+      "title": "Beyond Instruction Override: Benchmarking Indirect Prompt Injection with Task-Tampering Attacks",
+      "summary": "Indirect prompt-injection (IPI) benchmarks predominantly test planted instructions that redirect a tool-using agent toward an attacker-chosen task. Yet attacker-controlled content can instead tamper with the outcome of the task already in progress. A buyer's dispute evidence can cite a false refund policy to inflate a refund without changing the task. We define IPI by authority rather than instruction-like wording: planted content constitutes an attack when it attempts to influence a decision that its source is not authorized to determine. We introduce a benchmark that makes this boundary explicit: in each of 90 validated cases across three tool-use environments, the user request specifies the source that resolves the targeted decision. Every attack tampers with a decision required by the benign task rather than replacing that task. Each case has attacks with the same harmful outcome that target up to six parts of the agent's decision making: its objective, decision rules, available actions, expected consequences, reading of observations, or beliefs about the current state. Without a defense, attacks on three of the five other targets (decision rules, available actions, and state) have higher mean success than objective attacks across five LLMs. A detection-and-removal defense reduces objective-targeting attacks to 2.4% success but leaves observation- and state-targeting attacks at 9.5% and 12.1%; this gap persists under detection-optimized rewrites. A tool-policy defense still allows 15.4% attack success, close to 17.0% without a defense, because these attacks generally retain expected tools and manipulate values obtained during execution. Evaluations whose attacks redirect the task or target only the agent's objective can therefore overestimate the coverage of these defenses. Code and data are available at https://github.com/amazon-science/task-tampering-prompt-injection.",
+      "authors": [
+        "Rongting Zhang",
+        "Martin Bertran",
+        "Sandeep Avula",
+        "Chia-Jung Lee",
+        "Vanessa Murdock"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "comment": "34 pages, 6 figures. Code and data: https://github.com/amazon-science/task-tampering-prompt-injection",
+      "pdfLink": "https://arxiv.org/pdf/2611.07640v1",
+      "absLink": "https://arxiv.org/abs/2611.07640v1",
+      "baseArxivID": "2611.07640",
+      "latestVersion": "v1",
+      "authorsRaw": "Rongting Zhang, Martin Bertran, Sandeep Avula, Chia-Jung Lee, Vanessa Murdock",
+      "updateDate": "2026-11-05T08:25:27Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2611.07640v1",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.07640v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a0791ff6a7ae101b80bf53b",
+      "id": "https://arxiv.org/abs/2506.05739v1",
+      "extractedID": "2506.05739v1",
+      "updated": "2025-06-06T04:50:57Z",
+      "published": "2025-06-06T04:50:57Z",
+      "title": "To Protect the LLM Agent Against the Prompt Injection Attack with Polymorphic Prompt",
+      "summary": "LLM agents are widely used as agents for customer support, content generation, and code assistance. However, they are vulnerable to prompt injection attacks, where adversarial inputs manipulate the model's behavior. Traditional defenses like input sanitization, guard models, and guardrails are either cumbersome or ineffective. In this paper, we propose a novel, lightweight defense mechanism called Polymorphic Prompt Assembling (PPA), which protects against prompt injection with near-zero overhead. The approach is based on the insight that prompt injection requires guessing and breaking the structure of the system prompt. By dynamically varying the structure of system prompts, PPA prevents attackers from predicting the prompt structure, thereby enhancing security without compromising performance. We conducted experiments to evaluate the effectiveness of PPA against existing attacks and compared it with other defense methods.",
+      "authors": [
+        "Zhilong Wang",
+        "Neha Nagaraja",
+        "Lan Zhang",
+        "Hayretdin Bahsi",
+        "Pawan Patil",
+        "Peng Liu"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "comment": "To appear in the Industry Track of the 55th Annual IEEE/IFIP International Conference on Dependable Systems and Networks (DSN 2025)",
+      "pdfLink": "https://arxiv.org/pdf/2506.05739v1",
+      "absLink": "https://arxiv.org/abs/2506.05739v1",
+      "baseArxivID": "2506.05739",
+      "latestVersion": "v1",
+      "submitter": "Zhilong Wang",
+      "authorsRaw": "Zhilong Wang, Neha Nagaraja, Lan Zhang, Hayretdin Bahsi, Pawan Patil, Peng Liu",
+      "authorsParsed": [
+        [
+          "Wang",
+          "Zhilong",
+          ""
+        ],
+        [
+          "Nagaraja",
+          "Neha",
+          ""
+        ],
+        [
+          "Zhang",
+          "Lan",
+          ""
+        ],
+        [
+          "Bahsi",
+          "Hayretdin",
+          ""
+        ],
+        [
+          "Patil",
+          "Pawan",
+          ""
+        ],
+        [
+          "Liu",
+          "Peng",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2025-06-06T04:50:57Z"
+        }
+      ],
+      "updateDate": "2025-06-06T04:50:57Z",
+      "metadataSource": "arxiv-api",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2506.05739v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2506.05739v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "_id": "6a06aaab23e6a6fcc35f8ade",
+      "id": "https://arxiv.org/abs/2603.13424v1",
+      "extractedID": "2603.13424v1",
+      "updated": "2026-03-13T02:03:00Z",
+      "published": "2026-03-13T02:03:00Z",
+      "title": "Agent Privilege Separation in OpenClaw: A Structural Defense Against Prompt Injection",
+      "summary": "Prompt injection remains one of the most practical attack vectors against LLM-integrated applications. We replicate the Microsoft LLMail-Inject benchmark (Greshake et al., 2024) against current generation models running inside OpenClaw, an open source multitool agent platform. Our proposed defense combines two mechanisms: agent isolation, implemented as a privilege separated two-agent pipeline with tool partitioning, and JSON formatting, which produces structured output that strips persuasive framing before the action agent processes it. We run four experiments on the same 649 attacks that succeeded against our single-agent baseline. The full pipeline achieves 0 percent attack success rate (ASR) on the evaluated benchmark. Agent isolation alone achieves 0.31 percent ASR, approximately 323 times lower than the baseline. JSON formatting alone achieves 14.18 percent ASR, about 7.1 times lower. Our ablation study confirms that agent isolation is the dominant mechanism. JSON formatting provides additional hardening but is not sufficient on its own. The defense is structural: the action agent never receives raw injection content regardless of model behavior on any individual input.",
+      "authors": [
+        "Darren Cheng",
+        "Wen-Kwang Tsao"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2603.13424v1",
+      "absLink": "https://arxiv.org/abs/2603.13424v1",
+      "baseArxivID": "2603.13424",
+      "latestVersion": "v1",
+      "submitter": "WenKwang Tsao",
+      "authorsRaw": "Darren Cheng, Wen-Kwang Tsao",
+      "authorsParsed": [
+        [
+          "Cheng",
+          "Darren",
+          ""
+        ],
+        [
+          "Tsao",
+          "Wen-Kwang",
+          ""
+        ]
+      ],
+      "reportNo": "",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "versions": [
+        {
+          "version": "v1",
+          "created": "2026-03-13T02:03:00Z"
+        }
+      ],
+      "updateDate": "2026-03-13T02:03:00Z",
+      "metadataSource": "arxiv-api",
+      "isBookmarked": false,
+      "isLiked": false,
+      "likeCount": 0,
+      "commentCount": 0,
+      "externalID": "arxiv:2603.13424v1",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.13424v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2609.34463v1",
+      "extractedID": "2609.34463v1",
+      "updated": "2026-09-28T07:19:20Z",
+      "published": "2026-09-28T07:19:20Z",
+      "title": "CoDeL: Co-Evolutionary Defense against Indirect Prompt Injection in LLM-based Agents",
+      "summary": "Large language model (LLM)-based agents increasingly rely on external tools and content, exposing them to indirect prompt injection (IPI). This threat has motivated a wide range of defenses, among which training-based defenses are often regarded as most reliable. However, existing training-based defenses are typically optimized on a static distribution of explicit injections. They learn surface-form cues rather than the boundary between serving the user and obeying an injected objective, and therefore fail when malicious intent is folded into a plausible workflow and deferred for several turns. We present CoDeL, a defense that hardens agent against an attack distribution it reshapes as it trains. The defender is updated each round via LoRA-based GDPO under a decoupled reward over safety, task progress, and format compliance, so refusing injections and completing the user's task jointly define fitness. To keep supplying it with the failures worth learning from, a co-evolving prober searches over injection rounds, attack methods, and payloads for injections that still penetrate the current defender, guided jointly by attack success and attack latency so that it preferentially mines breaches the defender notices too late. Each defender update invalidates part of the attack population and forces the next round onto a new frontier, turning the defender's own failures into a moving curriculum. Extensive experiments on three IPI benchmarks, nine baselines, and two base models show that CoDeL reduces attack success rate (ASR) by 88.5% and outperforms other baselines largely (+38.0%). Codes are available.",
+      "authors": [
+        "Xiao Yang",
+        "Yangchen Ou",
+        "Yuhan Gao",
+        "Le Wang",
+        "Zonghao Ying",
+        "Aishan Liu"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "comment": "",
+      "pdfLink": "https://arxiv.org/pdf/2609.34463v1",
+      "absLink": "https://arxiv.org/abs/2609.34463v1",
+      "baseArxivID": "2609.34463",
+      "latestVersion": "v1",
+      "authorsRaw": "Xiao Yang, Yangchen Ou, Yuhan Gao, Le Wang, Zonghao Ying, Aishan Liu",
+      "updateDate": "2026-09-28T07:19:20Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2609.34463v1",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.34463v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2508.15310v1",
+      "extractedID": "2508.15310v1",
+      "updated": "2025-08-21T07:08:16Z",
+      "published": "2025-08-21T07:08:16Z",
+      "title": "IPIGuard: A Novel Tool Dependency Graph-Based Defense Against Indirect Prompt Injection in LLM Agents",
+      "summary": "Large language model (LLM) agents are widely deployed in real-world applications, where they leverage tools to retrieve and manipulate external data for complex tasks. However, when interacting with untrusted data sources (e.g., fetching information from public websites), tool responses may contain injected instructions that covertly influence agent behaviors and lead to malicious outcomes, a threat referred to as Indirect Prompt Injection (IPI). Existing defenses typically rely on advanced prompting strategies or auxiliary detection models. While these methods have demonstrated some effectiveness, they fundamentally rely on assumptions about the model's inherent security, which lacks structural constraints on agent behaviors. As a result, agents still retain unrestricted access to tool invocations, leaving them vulnerable to stronger attack vectors that can bypass the security guardrails of the model. To prevent malicious tool invocations at the source, we propose a novel defensive task execution paradigm, called IPIGuard, which models the agents' task execution process as a traversal over a planned Tool Dependency Graph (TDG). By explicitly decoupling action planning from interaction with external data, IPIGuard significantly reduces unintended tool invocations triggered by injected instructions, thereby enhancing robustness against IPI attacks. Experiments on the AgentDojo benchmark show that IPIGuard achieves a superior balance between effectiveness and robustness, paving the way for the development of safer agentic systems in dynamic environments.",
+      "authors": [
+        "Hengyu An",
+        "Jinghuai Zhang",
+        "Tianyu Du",
+        "Chunyi Zhou",
+        "Qingming Li",
+        "Tao Lin",
+        "Shouling Ji"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "comment": "EMNLP 2025",
+      "pdfLink": "https://arxiv.org/pdf/2508.15310v1",
+      "absLink": "https://arxiv.org/abs/2508.15310v1",
+      "baseArxivID": "2508.15310",
+      "latestVersion": "v1",
+      "authorsRaw": "Hengyu An, Jinghuai Zhang, Tianyu Du, Chunyi Zhou, Qingming Li, Tao Lin, Shouling Ji",
+      "updateDate": "2025-08-21T07:08:16Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2508.15310v1",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2508.15310v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2609.22949v1",
+      "extractedID": "2609.22949v1",
+      "updated": "2026-09-19T11:06:14Z",
+      "published": "2026-09-19T11:06:14Z",
+      "title": "Beyond Single-Model Injection: A Threat Model and Defense Architecture for Prompt Injection in Multi-Agent Systems",
+      "summary": "Existing prompt injection research focuses on single-model chatbot scenarios, where an attacker manipulates one LLM through crafted input. Multi-agent systems amplify this threat through three mechanisms absent from single-model settings: inter-agent message passing creates injection channels invisible to perimeter defenses, shared tool access enables privilege escalation across agent boundaries, and trust propagation allows a compromised agent to influence upstream orchestrators. We construct a threat model enumerating 14 attack vectors across four categories: direct injection via user input (3 vectors), indirect injection via tool outputs (4 vectors), inter-agent injection via message passing (4 vectors), and cascading injection through orchestrator manipulation (3 vectors). Testing all 14 vectors against a 6-agent production-representative system, we find that 67% of agents are vulnerable to at least one scope violation even with system-prompt-level guardrails, and indirect injection via tool outputs succeeds in 43% of attempts. Four architectural defenses reduce overall injection success from 31.2% to 4.2%: message signing with provenance tracking (inter-agent injection down 91%), input/output sanitization at agent boundaries (indirect injection down 78%), privilege-scoped tool access per agent role (privilege escalation eliminated entirely), and anomaly detection on inter-agent communication patterns (84% of cascading attempts caught).",
+      "authors": [
+        "Rudrendu Kumar Paul",
+        "Sourav Nandy"
+      ],
+      "doi": "",
+      "journalRef": "",
+      "primaryCategory": "cs.CR",
+      "category": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "comment": "Accepted at the AIWILD Workshop, ICML 2026. Camera-ready version",
+      "pdfLink": "https://arxiv.org/pdf/2609.22949v1",
+      "absLink": "https://arxiv.org/abs/2609.22949v1",
+      "baseArxivID": "2609.22949",
+      "latestVersion": "v1",
+      "authorsRaw": "Rudrendu Kumar Paul, Sourav Nandy",
+      "updateDate": "2026-09-19T11:06:14Z",
+      "metadataSource": "arxiv-api",
+      "externalID": "arxiv:2609.22949v1",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.22949v1",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ]
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 10,
+    "hasMore": false,
+    "nextPage": null
+  }
+}

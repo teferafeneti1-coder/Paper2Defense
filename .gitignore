@@ -1,0 +1,14 @@
+.env
+backend/.env
+*.env
+!.env.example
+!backend/.env.example
+
+# Python & IDE clutter
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+.DS_Store
